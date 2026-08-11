@@ -53,7 +53,7 @@ console.log(result);
     } finally {
       // Restore console.log
       console.log = originalLog;
-      setOutput(prev => [...prev, ...logs]);
+      setOutput(prev => [ ...logs]);
       setIsRunning(false);
     }
   };

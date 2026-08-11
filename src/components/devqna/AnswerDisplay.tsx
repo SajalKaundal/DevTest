@@ -265,7 +265,7 @@ export function AnswerDisplay({
                       </div>
                       <CardContent className="p-6 md:p-10">
                         <div className="flex flex-wrap gap-2 md:gap-3">
-                          {aiResponse.relatedConcepts.map((concept, i) => (
+                          {aiResponse.relatedConcepts?.map((concept, i) => (
                             <Badge key={i} variant="secondary" className="bg-slate-50 border-slate-100 text-slate-600 hover:text-primary hover:bg-primary/5 hover:border-primary/20 transition-all px-4 py-1.5 md:px-5 md:py-2 rounded-full text-xs md:text-sm font-bold">
                               {concept}
                             </Badge>
@@ -284,7 +284,7 @@ export function AnswerDisplay({
                         </div>
                       </div>
                       <CardContent className="p-6 md:p-10 space-y-3 md:space-y-4">
-                        {aiResponse.researchQueries.map((query, i) => (
+                        {aiResponse.researchQueries?.map((query, i) => (
                           <a 
                             key={i} 
                             href={`https://www.google.com/search?q=${encodeURIComponent(query)}`} 
