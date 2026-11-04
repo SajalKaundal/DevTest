@@ -23,7 +23,7 @@ export const ai = async (input: string, context: string): Promise<string> => {
 Rules:
 - Use the provided context to answer the user's question.
 - Every response must be exactly one sentence.
-- Keep responses under 20 words whenever possible.
+- Keep responses under 40 words whenever possible.
 - Do not provide explanations, examples, bullet points, or lists.
 - Do not include introductions, conclusions, or extra context.
 - Answer only the user's question.

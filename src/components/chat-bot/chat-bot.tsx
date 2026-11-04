@@ -5,6 +5,7 @@ import Message from "./message";
 import { ArrowRight, Bot, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { ai } from "@/ai/chat-bot/gemini";
+import { RAG } from "@/ai/rag/rag";
 
 export default function ChatBot({ context }: { context: string }) {
   const inputRef = useRef<HTMLInputElement>(null);
@@ -25,10 +26,10 @@ export default function ChatBot({ context }: { context: string }) {
     setIsOpen((prev) => !prev);
   };
 
-  const getOutput = async (e: React.SubmitEvent) => {
+  const getOutput = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if(!inputRef.current){
-      return
+    if (!inputRef.current) {
+      return;
     }
     const text = inputRef.current?.value.trim();
 
@@ -56,7 +57,7 @@ export default function ChatBot({ context }: { context: string }) {
 
     try {
       const response = await ai(text, context);
-
+      // const response = await RAG(text);             //RAG response
       setMessages((prev) =>
         prev?.map((message, index) =>
           index === messageIndex - 1
