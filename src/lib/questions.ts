@@ -6,7 +6,7 @@ import htmlCssAnswers from "./answers/html-css.json";
 import reactHooksAnswers from "./answers/react-hooks.json";
 import aiAnswers from "./answers/ai-agents.json";
 
-type Rewrite = { q: string; d: Difficulty; a: string; c: string; m?: string; u?: string; x?: string; f?: string[]; t?: string };
+type Rewrite = { q: string; d: Difficulty; a: string; c: string; m?: string; u?: string; x?: string; f?: string[]; t?: string; s?: string };
 const JS_REWRITES = jsAnswers as Record<string, Rewrite>;
 const NEXT_REWRITES = nextAnswers as Record<string, Rewrite>;
 const REACT_REWRITES = reactAnswers as Record<string, Rewrite>;
@@ -15,6 +15,9 @@ const REACT_HOOKS_REWRITES = reactHooksAnswers as Record<string, Rewrite>;
 const AI_REWRITES = aiAnswers as Record<string, Rewrite>;
 
 import type { Difficulty, Question } from "./topics";
+// relative imports only: next.config.ts loads this file (via src/lib/redirects.ts) for merge redirects
+import { DEFAULT_AUTHOR } from "../data/authors";
+import { FEATURED, REDIRECT_TO, REVIEWED_BY } from "../data/question-flags";
 export { TOPICS, type Topic, type Difficulty, type Question } from "./topics";
 
 function getDifficulty(i: number): Difficulty {
@@ -956,4 +959,28 @@ export const AI_AGENTS_QUESTIONS: Question[] = Object.entries(AI_REWRITES)
   .sort(([a], [b]) => Number(a.slice(2)) - Number(b.slice(2)))
   .map(([id, r]) => ({ id, topic: 'ai-agents', difficulty: r.d, question: r.q, answer: r.a, code: r.c, meta: r.m, updatedAt: r.u, mistakes: r.x, followUps: r.f, tip: r.t }));
 
-export const ALL_QUESTIONS = [...NEXTJS_QUESTIONS, ...REACT_QUESTIONS, ...JS_QUESTIONS, ...HTML_CSS_QUESTIONS, ...REACT_HOOKS_QUESTIONS, ...AI_AGENTS_QUESTIONS];
+const REWRITES_BY_TOPIC: Record<string, Record<string, Rewrite>> = {
+  nextjs: NEXT_REWRITES,
+  react: REACT_REWRITES,
+  javascript: JS_REWRITES,
+  "html-css": HTML_CSS_REWRITES,
+  "react-hooks": REACT_HOOKS_REWRITES,
+  "ai-agents": AI_REWRITES,
+};
+const FEATURED_IDS = new Set(Object.values(FEATURED).flat());
+
+/**
+ * Every question ever published, merged ones included, with editorial flags applied. Slugs and merge
+ * redirects are built from this list so a URL never changes when another question is merged away.
+ */
+export const EVERY_QUESTION: Question[] = [...NEXTJS_QUESTIONS, ...REACT_QUESTIONS, ...JS_QUESTIONS, ...HTML_CSS_QUESTIONS, ...REACT_HOOKS_QUESTIONS, ...AI_AGENTS_QUESTIONS].map((q) => ({
+  ...q,
+  section: REWRITES_BY_TOPIC[q.topic]?.[q.id]?.s,
+  author: DEFAULT_AUTHOR,
+  ...(REVIEWED_BY[q.id] ? { reviewedBy: REVIEWED_BY[q.id] } : {}),
+  ...(FEATURED_IDS.has(q.id) ? { featured: true } : {}),
+  ...(REDIRECT_TO[q.id] ? { redirectTo: REDIRECT_TO[q.id] } : {}),
+}));
+
+/** The live question set: everything except questions merged into another (see REDIRECT_TO). */
+export const ALL_QUESTIONS = EVERY_QUESTION.filter((q) => !q.redirectTo);

@@ -1,5 +1,8 @@
 import { ALL_QUESTIONS, type Difficulty, type Question, type Topic } from "@/lib/questions";
 import { BASE, TOPIC_IDS, TOPIC_INFO, topicPath } from "@/lib/question-routes";
+import { BY_ID, canonicalPath, findBySlug, finalTarget, slugOf } from "@/lib/question-urls";
+import { SUBTOPIC_LABELS } from "@/data/subtopics";
+import { FEATURED } from "@/data/question-flags";
 import CONTENT_DATES from "../../content/answers/dates.json";
 
 // light route helpers live in question-routes.ts so client components can use them without the question bank
@@ -15,58 +18,16 @@ export { BASE, TOPIC_INFO, TOPIC_IDS, isTopic, topicPath, topicPagePath } from "
 
 export const DIFFICULTIES: Difficulty[] = ["Easy", "Medium", "Hard"];
 
-function slugify(s: string) {
-  const full = s
-    .toLowerCase()
-    .replace(/[`'"’]/g, "")
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-  if (full.length <= 80) return full;
-  const cut = full.slice(0, 80);
-  return cut.slice(0, cut.lastIndexOf("-")) || cut; // end on a whole word
-}
-
-/* slugs are unique per topic; a repeated title gets its id appended */
-const SLUG_BY_ID = new Map<string, string>();
-const BY_SLUG = new Map<string, Question>();
-for (const t of TOPIC_IDS) {
-  const seen = new Set<string>();
-  for (const q of ALL_QUESTIONS.filter((x) => x.topic === t)) {
-    let slug = slugify(q.question) || q.id;
-    if (seen.has(slug)) slug = `${slug}-${q.id}`;
-    seen.add(slug);
-    SLUG_BY_ID.set(q.id, slug);
-    BY_SLUG.set(`${t}/${slug}`, q);
-  }
-}
-
 export const TOPIC_PAGE_SIZE = 40;
 
-/**
- * Near-duplicate questions: the React set repeats the dedicated React Hooks questions. Each duplicate
- * keeps its URL (old links, bookmarks and study-app progress keep working), but every link, canonical
- * tag and sitemap entry uses the stronger React Hooks page, so Google indexes one page per question.
- */
-export const CANONICAL_TWIN: Record<string, string> = {
-  r43: "rh1", // useState
-  r45: "rh2", // useEffect
-  r49: "rh3", // useContext
-  r59: "rh4", // useReducer
-  r53: "rh5", // useCallback
-  r52: "rh6", // useMemo
-  r50: "rh7", // useRef
-  r61: "rh8", // useLayoutEffect
-  r63: "rh9", // useImperativeHandle
-  n115: "n107", // Next.js asks "How do you protect routes using middleware?" twice; the first page is canonical
-};
+// slugs, duplicate canonicals and merge redirects live in question-urls.ts (next.config.ts loads it)
+export { CANONICAL_TWIN } from "@/lib/question-urls";
 
-const ownPath = (q: Question) => `${BASE}/${q.topic}/${SLUG_BY_ID.get(q.id)}`;
-/** The canonical URL for a question: its own page, or its twin's page when it is a known duplicate. */
-export const questionPath = (q: Question): string => {
-  const twin = CANONICAL_TWIN[q.id] && ALL_QUESTIONS.find((x) => x.id === CANONICAL_TWIN[q.id]);
-  return twin ? ownPath(twin) : ownPath(q);
-};
+/**
+ * The canonical URL for a question: its own page, its twin's page when it is a known duplicate, or the
+ * final target's page when it has been merged (redirectTo).
+ */
+export const questionPath = (q: Question): string => canonicalPath(q);
 export const studyAppPath = (q: Question) => `/questions-answers?topic=${q.topic}&q=${q.id}`;
 
 export const questionsIn = (t: Topic) => ALL_QUESTIONS.filter((q) => q.topic === t);
@@ -81,18 +42,22 @@ export const allTopicPageParams = () =>
     const count = topicPageCount(topic);
     return Array.from({ length: Math.max(0, count - 1) }, (_, idx) => ({ topic, page: String(idx + 2) }));
   });
-const BY_ID = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
+/** Any question by id, merged ones included (followUps may still name one). */
 export const questionById = (id: string) => BY_ID.get(id);
 /** Follow-up questions, one per canonical URL, never linking back to the page itself. */
 export const followUpsOf = (q: Question) => {
   const seen = new Set([questionPath(q)]);
   return (q.followUps ?? [])
     .map(questionById)
+    .map((x) => x && finalTarget(x)) // a merged follow-up points at the page that replaced it
     .filter((x): x is Question => !!x && !seen.has(questionPath(x)) && !!seen.add(questionPath(x)));
 };
-export const findQuestion = (t: string, slug: string) => BY_SLUG.get(`${t}/${slug}`);
-export const allQuestionParams = () =>
-  ALL_QUESTIONS.map((q) => ({ topic: q.topic, slug: SLUG_BY_ID.get(q.id)! }));
+/** A live question by its URL; merged questions have no page (their URL redirects). */
+export const findQuestion = (t: string, slug: string) => {
+  const q = findBySlug(t, slug);
+  return q && !q.redirectTo ? q : undefined;
+};
+export const allQuestionParams = () => ALL_QUESTIONS.map((q) => ({ topic: q.topic, slug: slugOf(q) }));
 
 /** Markdown answer -> plain text, for meta descriptions and llms.txt summaries. */
 export function plainText(md: string) {
@@ -218,3 +183,25 @@ export const formatDate = (iso: string) =>
     year: "numeric",
     timeZone: "UTC",
   });
+
+/** "Start here" picks for a topic, in the order listed in src/data/question-flags.ts. */
+export function featuredIn(t: Topic): Question[] {
+  return (FEATURED[t] ?? [])
+    .map((id) => BY_ID.get(id))
+    .filter((q): q is Question => !!q && q.topic === t && !q.redirectTo);
+}
+
+export const subtopicLabel = (q: Question) =>
+  (q.section && SUBTOPIC_LABELS[`${q.topic}/${q.section}`]) || TOPIC_INFO[q.topic].label;
+
+/** Consecutive runs of questions that share a subtopic, in list order, for H2-grouped hub lists. */
+export function groupBySubtopic<T extends Question>(qs: T[]): { key: string; label: string; items: T[] }[] {
+  const groups: { key: string; label: string; items: T[] }[] = [];
+  for (const q of qs) {
+    const key = `${q.topic}/${q.section ?? ""}`;
+    const last = groups[groups.length - 1];
+    if (last?.key === key) last.items.push(q);
+    else groups.push({ key, label: subtopicLabel(q), items: [q] });
+  }
+  return groups;
+}

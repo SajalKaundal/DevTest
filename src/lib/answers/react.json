@@ -12,7 +12,8 @@
    "r145"
   ],
   "t": "Define it in one line, then mention components, declarative UI and one-way data flow.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r2": {
   "q": "Why use React?",
@@ -27,7 +28,8 @@
    "r89"
   ],
   "t": "Give one concrete benefit you've seen, such as reusing components across pages.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r3": {
   "q": "What are components?",
@@ -42,7 +44,8 @@
    "r40"
   ],
   "t": "Describe a component as a function from props and state to UI.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r4": {
   "q": "Difference between Functional and Class components?",
@@ -57,7 +60,8 @@
    "r42"
   ],
   "t": "Explain why the community moved to functions: simpler code and logic reuse through hooks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r5": {
   "q": "What is JSX?",
@@ -72,7 +76,8 @@
    "r152"
   ],
   "t": "Say JSX is syntax that compiles to function calls, not HTML.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r6": {
   "q": "How does JSX work under the hood?",
@@ -87,7 +92,8 @@
    "r38"
   ],
   "t": "Write out what `<h1 className=\"x\">Hi</h1>` compiles to.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r7": {
   "q": "What is the Virtual DOM?",
@@ -102,7 +108,8 @@
    "r89"
   ],
   "t": "Explain the cycle: render to a tree, compare with the previous tree, apply the differences.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r8": {
   "q": "How does React update the DOM?",
@@ -117,7 +124,8 @@
    "r84"
   ],
   "t": "Name the two phases: render (compute) and commit (apply to the DOM).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r9": {
   "q": "What is reconciliation?",
@@ -132,7 +140,8 @@
    "r172"
   ],
   "t": "Mention the two rules React uses: different types replace the tree, keys match list items.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r10": {
   "q": "What is a key in React?",
@@ -147,7 +156,8 @@
    "r32"
   ],
   "t": "Give the bug example: typing in an input, deleting an earlier row, and the text jumping.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r11": {
   "q": "Why are keys important?",
@@ -162,7 +172,8 @@
    "r196"
   ],
   "t": "Use a database ID as the default key.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r12": {
   "q": "What are props?",
@@ -177,7 +188,8 @@
    "r33"
   ],
   "t": "Compare props to function arguments.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r13": {
   "q": "Difference between props and state?",
@@ -192,7 +204,8 @@
    "r19"
   ],
   "t": "Answer with ownership: the parent owns props, the component owns state.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r14": {
   "q": "What is state?",
@@ -207,7 +220,8 @@
    "r13"
   ],
   "t": "Mention state is a snapshot per render.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r15": {
   "q": "How to update state?",
@@ -222,7 +236,8 @@
    "rh1"
   ],
   "t": "Show the updater form `setCount(c => c + 1)`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r16": {
   "q": "Is state update asynchronous?",
@@ -237,7 +252,8 @@
    "r81"
   ],
   "t": "Explain batching and that state is a snapshot.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r17": {
   "q": "What is setState()?",
@@ -252,7 +268,8 @@
    "rh1"
   ],
   "t": "Contrast class `setState` merging with hook setters.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r18": {
   "q": "What is 'lifting state up'?",
@@ -267,7 +284,8 @@
    "r106"
   ],
   "t": "Use two inputs that must stay in sync as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r19": {
   "q": "What is prop drilling?",
@@ -282,7 +300,8 @@
    "r18"
   ],
   "t": "Mention composition (passing components as children) as a fix before context.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r20": {
   "q": "What is the component lifecycle?",
@@ -297,7 +316,8 @@
    "r4"
   ],
   "t": "Name mount, update and unmount, then link them to effects.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r21": {
   "q": "What are the common lifecycle methods in class components?",
@@ -312,7 +332,8 @@
    "r165"
   ],
   "t": "Mention which methods are still used and which are legacy.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r22": {
   "q": "What is the render method?",
@@ -327,7 +348,8 @@
    "r73"
   ],
   "t": "Say render only describes UI.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r23": {
   "q": "What is a Fragment?",
@@ -342,7 +364,8 @@
    "r3"
   ],
   "t": "Show the short syntax and when you need the long form.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r24": {
   "q": "What is Strict Mode?",
@@ -357,7 +380,8 @@
    "r22"
   ],
   "t": "Explain double rendering surfaces impure code.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r25": {
   "q": "What is a controlled component?",
@@ -372,7 +396,8 @@
    "r170"
   ],
   "t": "Contrast with uncontrolled inputs in one sentence.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "r26": {
   "q": "What is an uncontrolled component?",
@@ -387,7 +412,8 @@
    "r134"
   ],
   "t": "Mention refs or form data to read the value.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r27": {
   "q": "How to handle forms in React?",
@@ -402,7 +428,8 @@
    "rh12"
   ],
   "t": "Mention React 19 form actions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r28": {
   "q": "How to handle events in React?",
@@ -417,7 +444,8 @@
    "r83"
   ],
   "t": "Show passing arguments with an arrow function.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r29": {
   "q": "What is a Synthetic Event?",
@@ -432,7 +460,8 @@
    "r27"
   ],
   "t": "Explain the cross-browser wrapper idea.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r30": {
   "q": "Difference between default and named exports?",
@@ -447,7 +476,8 @@
    "r3"
   ],
   "t": "Note `React.lazy` needs a default export.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r31": {
   "q": "What is conditional rendering?",
@@ -462,7 +492,8 @@
    "r23"
   ],
   "t": "Show ternary, `&&` and early return.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r32": {
   "q": "What is list rendering?",
@@ -477,7 +508,8 @@
    "r185"
   ],
   "t": "Mention `map` and stable keys.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r33": {
   "q": "What is the children prop?",
@@ -492,7 +524,8 @@
    "r23"
   ],
   "t": "Use a Card or Layout component as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r34": {
   "q": "What are default props?",
@@ -507,7 +540,8 @@
    "r3"
   ],
   "t": "Show default values in destructuring.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r35": {
   "q": "What are PropTypes?",
@@ -522,7 +556,8 @@
    "r40"
   ],
   "t": "Contrast runtime checks with compile-time types.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r36": {
   "q": "What is React DevTools?",
@@ -537,7 +572,8 @@
    "r164"
   ],
   "t": "Mention inspecting props, state and hooks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r37": {
   "q": "What is Create React App (CRA)?",
@@ -552,7 +588,8 @@
    "r99"
   ],
   "t": "Explain why the ecosystem moved on.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r38": {
   "q": "What is Vite?",
@@ -567,7 +604,8 @@
    "r100"
   ],
   "t": "Mention fast dev server and native ES modules.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r39": {
   "q": "What is component composition?",
@@ -582,7 +620,8 @@
    "r166"
   ],
   "t": "Show a layout that takes children and slots.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r40": {
   "q": "What is a reusable component?",
@@ -597,7 +636,8 @@
    "r104"
   ],
   "t": "Describe a small API with sensible defaults.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r41": {
   "q": "What are React Hooks?",
@@ -612,7 +652,8 @@
    "rh1"
   ],
   "t": "Name a few built-in hooks and what each is for.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r42": {
   "q": "Why were Hooks introduced?",
@@ -627,7 +668,8 @@
    "r167"
   ],
   "t": "Name the problems they solved: wrapper hell, confusing `this`, split lifecycle logic.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r43": {
   "q": "What is useState?",
@@ -642,7 +684,8 @@
    "r44"
   ],
   "t": "Show the updater function.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r44": {
   "q": "Can we use multiple state variables?",
@@ -657,7 +700,8 @@
    "r14"
   ],
   "t": "Explain when to group values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r45": {
   "q": "What is useEffect?",
@@ -672,7 +716,8 @@
    "r70"
   ],
   "t": "Say effects synchronise with external systems.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r46": {
   "q": "Equivalent of lifecycle methods in useEffect?",
@@ -687,7 +732,8 @@
    "r47"
   ],
   "t": "Map mount, update and unmount to effect patterns.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r47": {
   "q": "What is the dependency array in useEffect?",
@@ -702,7 +748,8 @@
    "r45"
   ],
   "t": "Explain the three forms: none, empty and listed.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r48": {
   "q": "What is the cleanup function in useEffect?",
@@ -717,7 +764,8 @@
    "r45"
   ],
   "t": "Mention cleanup runs before the next effect too.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r49": {
   "q": "What is useContext?",
@@ -732,7 +780,8 @@
    "r19"
   ],
   "t": "Mention the re-render cost.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r50": {
   "q": "What is useRef?",
@@ -747,7 +796,8 @@
    "r63"
   ],
   "t": "Name both uses: DOM access and mutable values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-basics-hooks"
  },
  "r51": {
   "q": "Difference between useRef and state?",
@@ -762,7 +812,8 @@
    "r84"
   ],
   "t": "State: both persist, only state re-renders.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r52": {
   "q": "What is useMemo?",
@@ -777,7 +828,8 @@
    "r94"
   ],
   "t": "Name expensive work and stable references as reasons.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r53": {
   "q": "What is useCallback?",
@@ -792,7 +844,8 @@
    "r55"
   ],
   "t": "Give the memo child example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r54": {
   "q": "Difference: useMemo vs useCallback?",
@@ -807,7 +860,8 @@
    "r83"
   ],
   "t": "Show the equivalence.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r55": {
   "q": "When to use memoization?",
@@ -822,7 +876,8 @@
    "r79"
   ],
   "t": "Say you'd profile first, and mention the React Compiler.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r56": {
   "q": "What is React.memo?",
@@ -837,7 +892,8 @@
    "r92"
   ],
   "t": "Explain shallow prop comparison.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r57": {
   "q": "What is a custom hook?",
@@ -852,7 +908,8 @@
    "r194"
   ],
   "t": "Show a small custom hook you've written.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r58": {
   "q": "What are the Rules of Hooks?",
@@ -867,7 +924,8 @@
    "r57"
   ],
   "t": "Explain React relies on call order.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r59": {
   "q": "What is useReducer?",
@@ -882,7 +940,8 @@
    "r113"
   ],
   "t": "Mention reducers are pure.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r60": {
   "q": "useReducer vs useState?",
@@ -897,7 +956,8 @@
    "r120"
   ],
   "t": "Frame the choice by update complexity.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r61": {
   "q": "What is useLayoutEffect?",
@@ -912,7 +972,8 @@
    "r50"
   ],
   "t": "Give the measure-then-position example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r62": {
   "q": "Difference: useEffect vs useLayoutEffect?",
@@ -927,7 +988,8 @@
    "r74"
   ],
   "t": "Explain timing relative to paint.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r63": {
   "q": "What is useImperativeHandle?",
@@ -942,7 +1004,8 @@
    "r51"
   ],
   "t": "Give a focus or scroll example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r64": {
   "q": "What is forwardRef?",
@@ -957,7 +1020,8 @@
    "r40"
   ],
   "t": "Mention the React 19 change.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r65": {
   "q": "What is useId?",
@@ -972,7 +1036,8 @@
    "r40"
   ],
   "t": "Use labels and aria attributes as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r66": {
   "q": "What is useTransition?",
@@ -987,7 +1052,8 @@
    "rh14"
   ],
   "t": "Use a slow filtered list as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r67": {
   "q": "What is useDeferredValue?",
@@ -1002,7 +1068,8 @@
    "r89"
   ],
   "t": "Compare with useTransition.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r68": {
   "q": "What is batching?",
@@ -1017,7 +1084,8 @@
    "r84"
   ],
   "t": "Explain why batching improves performance.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r69": {
   "q": "What is a stale closure in hooks?",
@@ -1032,7 +1100,8 @@
    "j10"
   ],
   "t": "Show a timer reading old state and the fix.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r70": {
   "q": "How to avoid infinite loops in useEffect?",
@@ -1047,7 +1116,8 @@
    "rh2"
   ],
   "t": "List the three common causes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r71": {
   "q": "What is a dependency warning?",
@@ -1062,7 +1132,8 @@
    "rh5"
   ],
   "t": "Explain why the rule exists.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r72": {
   "q": "What is cleanup in hooks?",
@@ -1077,7 +1148,8 @@
    "r176"
   ],
   "t": "Name what needs cleanup.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r73": {
   "q": "What is a side effect?",
@@ -1092,7 +1164,8 @@
    "r72"
   ],
   "t": "Give examples of side effects.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r74": {
   "q": "What is the render cycle?",
@@ -1107,7 +1180,8 @@
    "r22"
   ],
   "t": "Name trigger, render and commit.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r75": {
   "q": "What is hook call order?",
@@ -1122,7 +1196,8 @@
    "r57"
   ],
   "t": "Explain hooks are stored by position.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r76": {
   "q": "Why hooks cannot be conditional?",
@@ -1137,7 +1212,8 @@
    "r57"
   ],
   "t": "Show the fixed version.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r77": {
   "q": "Custom hook example?",
@@ -1152,7 +1228,8 @@
    "r169"
   ],
   "t": "Walk through a useFetch or useToggle.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r78": {
   "q": "How to share logic via hooks?",
@@ -1167,7 +1244,8 @@
    "r169"
   ],
   "t": "Contrast with context.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r79": {
   "q": "Hook performance optimization?",
@@ -1182,7 +1260,8 @@
    "r94"
   ],
   "t": "Describe your profiling workflow.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r80": {
   "q": "What is lazy initialization in useState?",
@@ -1197,7 +1276,8 @@
    "r52"
   ],
   "t": "Show both forms.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-hooks-advanced"
  },
  "r81": {
   "q": "What is a state updater function?",
@@ -1212,7 +1292,8 @@
    "r16"
   ],
   "t": "Show the counter example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r82": {
   "q": "What is a functional update?",
@@ -1227,7 +1308,8 @@
    "r68"
   ],
   "t": "Explain when the next state depends on the previous.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r83": {
   "q": "What is referential equality?",
@@ -1242,7 +1324,8 @@
    "j6"
   ],
   "t": "Explain reference comparison.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r84": {
   "q": "What is a re-render?",
@@ -1257,7 +1340,8 @@
    "r163"
   ],
   "t": "Separate render from commit.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r85": {
   "q": "What triggers a re-render?",
@@ -1272,7 +1356,8 @@
    "r56"
   ],
   "t": "List the triggers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r86": {
   "q": "What is batching in React 18?",
@@ -1287,7 +1372,8 @@
    "r90"
   ],
   "t": "Mention automatic batching.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r87": {
   "q": "What is Strict Mode double render?",
@@ -1302,7 +1388,8 @@
    "r22"
   ],
   "t": "Say it reveals impure code.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r88": {
   "q": "What is effect tearing?",
@@ -1317,7 +1404,8 @@
    "r66"
   ],
   "t": "Explain tearing in concurrent rendering.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r89": {
   "q": "What is concurrent rendering?",
@@ -1332,7 +1420,8 @@
    "r88"
   ],
   "t": "Name the features it enables.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r90": {
   "q": "What is a transition update?",
@@ -1347,7 +1436,8 @@
    "rh14"
   ],
   "t": "Give urgent and non-urgent examples.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r91": {
   "q": "What is React performance optimization?",
@@ -1362,7 +1452,8 @@
    "r96"
   ],
   "t": "List techniques by impact.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r92": {
   "q": "What causes unnecessary re-renders?",
@@ -1377,7 +1468,8 @@
    "r163"
   ],
   "t": "Name common causes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r93": {
   "q": "How to prevent re-renders?",
@@ -1392,7 +1484,8 @@
    "r79"
   ],
   "t": "Mention moving state down.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r94": {
   "q": "What is memoization in React?",
@@ -1407,7 +1500,8 @@
    "r55"
   ],
   "t": "Name the three tools.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r95": {
   "q": "What is lazy loading?",
@@ -1422,7 +1516,8 @@
    "r125"
   ],
   "t": "Give route-level splitting as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r96": {
   "q": "What is code splitting?",
@@ -1437,7 +1532,8 @@
    "r100"
   ],
   "t": "Mention dynamic `import()`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r97": {
   "q": "What is Suspense?",
@@ -1452,7 +1548,8 @@
    "r89"
   ],
   "t": "Explain fallbacks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r98": {
   "q": "What is React.lazy?",
@@ -1467,7 +1564,8 @@
    "r125"
   ],
   "t": "Show lazy with Suspense.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r99": {
   "q": "Bundle size optimization?",
@@ -1482,7 +1580,8 @@
    "r38"
   ],
   "t": "Mention analysers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r100": {
   "q": "What is tree shaking?",
@@ -1497,7 +1596,8 @@
    "n134"
   ],
   "t": "Explain ES modules.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r101": {
   "q": "Folder structure best practice?",
@@ -1512,7 +1612,8 @@
    "r103"
   ],
   "t": "Describe a feature-based structure.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r102": {
   "q": "Smart vs Dumb components?",
@@ -1527,7 +1628,8 @@
    "r101"
   ],
   "t": "Explain the idea and the hooks-era view.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r103": {
   "q": "Container vs Presentational?",
@@ -1542,7 +1644,8 @@
    "r169"
   ],
   "t": "Mention custom hooks as the modern alternative.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r104": {
   "q": "What is Atomic Design?",
@@ -1557,7 +1660,8 @@
    "r105"
   ],
   "t": "Name the levels briefly.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r105": {
   "q": "What is scalable architecture?",
@@ -1572,7 +1676,8 @@
    "r159"
   ],
   "t": "Talk about boundaries and ownership.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r106": {
   "q": "What is global state?",
@@ -1587,7 +1692,8 @@
    "r120"
   ],
   "t": "Separate UI, server and URL state.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r107": {
   "q": "What is Context API?",
@@ -1602,7 +1708,8 @@
    "r19"
   ],
   "t": "Mention splitting contexts.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r108": {
   "q": "Context vs Redux?",
@@ -1617,7 +1724,8 @@
    "r120"
   ],
   "t": "Give a use case for each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r109": {
   "q": "What is Redux?",
@@ -1632,7 +1740,8 @@
    "r108"
   ],
   "t": "Explain the one-way flow.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r110": {
   "q": "What is Redux Toolkit?",
@@ -1647,7 +1756,8 @@
    "r140"
   ],
   "t": "Mention createSlice and RTK Query.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-rendering-perf"
  },
  "r111": {
   "q": "What is a Store?",
@@ -1662,7 +1772,8 @@
    "r114"
   ],
   "t": "Explain the single source of truth.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r112": {
   "q": "What is a Reducer?",
@@ -1677,7 +1788,8 @@
    "r111"
   ],
   "t": "Stress purity.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r113": {
   "q": "What is an Action?",
@@ -1692,7 +1804,8 @@
    "r115"
   ],
   "t": "Show an action object.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r114": {
   "q": "What is Dispatch?",
@@ -1707,7 +1820,8 @@
    "r116"
   ],
   "t": "Explain the flow.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r115": {
   "q": "What is Middleware in Redux?",
@@ -1722,7 +1836,8 @@
    "r109"
   ],
   "t": "Give logging as an example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r116": {
   "q": "What is Redux Thunk?",
@@ -1737,7 +1852,8 @@
    "r174"
   ],
   "t": "Show async dispatch.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r117": {
   "q": "What is Redux Saga?",
@@ -1752,7 +1868,8 @@
    "j151"
   ],
   "t": "Mention generators.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r118": {
   "q": "What is Zustand?",
@@ -1767,7 +1884,8 @@
    "r88"
   ],
   "t": "Explain why it's lightweight.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r119": {
   "q": "What is Recoil?",
@@ -1782,7 +1900,8 @@
    "r107"
   ],
   "t": "Mention atoms and alternatives like Jotai.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r120": {
   "q": "When to use which state tool?",
@@ -1797,7 +1916,8 @@
    "r140"
   ],
   "t": "Map state types to tools.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r121": {
   "q": "What is React Router?",
@@ -1812,7 +1932,8 @@
    "r129"
   ],
   "t": "Mention data routers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r122": {
   "q": "What is dynamic routing?",
@@ -1827,7 +1948,8 @@
    "r123"
   ],
   "t": "Show a `:id` route.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r123": {
   "q": "What is nested routing?",
@@ -1842,7 +1964,8 @@
    "r124"
   ],
   "t": "Describe layout routes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r124": {
   "q": "What are protected routes?",
@@ -1857,7 +1980,8 @@
    "r121"
   ],
   "t": "Show a wrapper route.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r125": {
   "q": "What are lazy routes?",
@@ -1872,7 +1996,8 @@
    "r121"
   ],
   "t": "Show lazy routes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r126": {
   "q": "What is navigation?",
@@ -1887,7 +2012,8 @@
    "r130"
   ],
   "t": "Name Link and useNavigate.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r127": {
   "q": "What are params?",
@@ -1902,7 +2028,8 @@
    "r121"
   ],
   "t": "Mention parsing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r128": {
   "q": "What is a query string?",
@@ -1917,7 +2044,8 @@
    "r183"
   ],
   "t": "Mention `useSearchParams`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r129": {
   "q": "What is useNavigate?",
@@ -1932,7 +2060,8 @@
    "r198"
   ],
   "t": "Show navigate after submit.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r130": {
   "q": "What is useParams?",
@@ -1947,7 +2076,8 @@
    "r121"
   ],
   "t": "Show reading an id.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r131": {
   "q": "Controlled vs Uncontrolled Forms?",
@@ -1962,7 +2092,8 @@
    "r135"
   ],
   "t": "Compare control versus performance.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r132": {
   "q": "Form validation?",
@@ -1977,7 +2108,8 @@
    "r27"
   ],
   "t": "Mention schema validation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r133": {
   "q": "What is Formik?",
@@ -1992,7 +2124,8 @@
    "r27"
   ],
   "t": "Compare with React Hook Form.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r134": {
   "q": "What is React Hook Form?",
@@ -2007,7 +2140,8 @@
    "r135"
   ],
   "t": "Mention uncontrolled inputs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r135": {
   "q": "Performance in forms?",
@@ -2022,7 +2156,8 @@
    "r178"
   ],
   "t": "Name isolation and uncontrolled inputs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r136": {
   "q": "How to fetch data?",
@@ -2037,7 +2172,8 @@
    "r140"
   ],
   "t": "Mention data libraries.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r137": {
   "q": "Axios vs Fetch?",
@@ -2052,7 +2188,8 @@
    "r160"
   ],
   "t": "Compare features.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r138": {
   "q": "Error handling in API?",
@@ -2067,7 +2204,8 @@
    "r174"
   ],
   "t": "Describe user-friendly messages.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r139": {
   "q": "Loading states?",
@@ -2082,7 +2220,8 @@
    "r31"
   ],
   "t": "Mention Suspense.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r140": {
   "q": "Caching strategies?",
@@ -2097,7 +2236,8 @@
    "r120"
   ],
   "t": "Explain stale-while-revalidate.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-state-routing-data"
  },
  "r141": {
   "q": "What is SSR (Server-Side Rendering)?",
@@ -2112,7 +2252,8 @@
    "n3"
   ],
   "t": "Compare first load and SEO.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r142": {
   "q": "What is CSR (Client-Side Rendering)?",
@@ -2127,7 +2268,8 @@
    "r145"
   ],
   "t": "Explain trade-offs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r143": {
   "q": "What is SSG (Static Site Generation)?",
@@ -2142,7 +2284,8 @@
    "n36"
   ],
   "t": "Mention ISR.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r144": {
   "q": "What is Hydration?",
@@ -2157,7 +2300,8 @@
    "r65"
   ],
   "t": "Explain hydration errors.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r145": {
   "q": "What is Next.js?",
@@ -2172,7 +2316,8 @@
    "r141"
   ],
   "t": "Name main features.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r146": {
   "q": "Why use Next.js?",
@@ -2187,7 +2332,8 @@
    "r141"
   ],
   "t": "Tie benefits to needs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r147": {
   "q": "What are Server Components?",
@@ -2202,7 +2348,8 @@
    "n72"
   ],
   "t": "Explain less client JS.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r148": {
   "q": "What are Client Components?",
@@ -2217,7 +2364,8 @@
    "n67"
   ],
   "t": "Push \"use client\" down.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r149": {
   "q": "What is Edge Rendering?",
@@ -2232,7 +2380,8 @@
    "r141"
   ],
   "t": "Explain latency trade-offs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r150": {
   "q": "What is Streaming?",
@@ -2247,7 +2396,8 @@
    "r141"
   ],
   "t": "Describe progressive HTML.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r151": {
   "q": "XSS in React?",
@@ -2262,7 +2412,8 @@
    "j131"
   ],
   "t": "Name the escape hatches.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r152": {
   "q": "How React prevents XSS?",
@@ -2277,7 +2428,8 @@
    "j131"
   ],
   "t": "Explain automatic escaping.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r153": {
   "q": "What is Sanitization?",
@@ -2292,7 +2444,8 @@
    "r155"
   ],
   "t": "Mention allowlists.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r154": {
   "q": "What is CORS in React?",
@@ -2307,7 +2460,8 @@
    "j99"
   ],
   "t": "Explain the browser's role.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r155": {
   "q": "Auth in React?",
@@ -2322,7 +2476,8 @@
    "n111"
   ],
   "t": "Prefer httpOnly cookies.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r156": {
   "q": "What is Testing?",
@@ -2337,7 +2492,8 @@
    "r160"
   ],
   "t": "Describe a testing strategy.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r157": {
   "q": "What is Jest?",
@@ -2352,7 +2508,8 @@
    "r159"
   ],
   "t": "Mention Vitest as an alternative.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r158": {
   "q": "What is React Testing Library?",
@@ -2367,7 +2524,8 @@
    "r160"
   ],
   "t": "Name user-centric queries.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r159": {
   "q": "Unit vs Integration testing?",
@@ -2382,7 +2540,8 @@
    "n183"
   ],
   "t": "Give examples of each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r160": {
   "q": "Mocking APIs in tests?",
@@ -2397,7 +2556,8 @@
    "r176"
   ],
   "t": "Mention network-level mocking.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r161": {
   "q": "How to debug a React app?",
@@ -2412,7 +2572,8 @@
    "r164"
   ],
   "t": "Describe tools you use.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r162": {
   "q": "React DevTools Profiler?",
@@ -2427,7 +2588,8 @@
    "r93"
   ],
   "t": "Explain flame charts.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r163": {
   "q": "Why is a component re-rendering?",
@@ -2442,7 +2604,8 @@
    "r93"
   ],
   "t": "Mention \"why did this render\".",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r164": {
   "q": "How to trace performance issues?",
@@ -2457,7 +2620,8 @@
    "r99"
   ],
   "t": "Describe your steps.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r165": {
   "q": "What are Error Boundaries?",
@@ -2472,7 +2636,8 @@
    "r4"
   ],
   "t": "List what they don't catch.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r166": {
   "q": "What is HOC (Higher-Order Component)?",
@@ -2487,7 +2652,8 @@
    "r39"
   ],
   "t": "Mention hooks replaced most HOCs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r167": {
   "q": "What are Render Props?",
@@ -2502,7 +2668,8 @@
    "r39"
   ],
   "t": "Compare with hooks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r168": {
   "q": "What are Compound Components?",
@@ -2517,7 +2684,8 @@
    "r107"
   ],
   "t": "Give Tabs as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r169": {
   "q": "Custom Hooks Pattern?",
@@ -2532,7 +2700,8 @@
    "r195"
   ],
   "t": "Show one focused hook.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r170": {
   "q": "Controlled Pattern?",
@@ -2547,7 +2716,8 @@
    "r40"
   ],
   "t": "Explain value plus onChange.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-ssr-security-testing"
  },
  "r171": {
   "q": "How to fix infinite re-render?",
@@ -2562,7 +2732,8 @@
    "r47"
   ],
   "t": "List causes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r172": {
   "q": "Key issues in list?",
@@ -2577,7 +2748,8 @@
    "r196"
   ],
   "t": "Show the bug.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r173": {
   "q": "State not updating immediately?",
@@ -2592,7 +2764,8 @@
    "r15"
   ],
   "t": "Explain snapshots.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r174": {
   "q": "Async bugs in React?",
@@ -2607,7 +2780,8 @@
    "r72"
   ],
   "t": "Mention AbortController.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r175": {
   "q": "What are memory leaks?",
@@ -2622,7 +2796,8 @@
    "j103"
   ],
   "t": "List sources.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r176": {
   "q": "Race conditions in fetching?",
@@ -2637,7 +2812,8 @@
    "r140"
   ],
   "t": "Show an ignore flag.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r177": {
   "q": "Stale data issues?",
@@ -2652,7 +2828,8 @@
    "r120"
   ],
   "t": "Mention invalidation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r178": {
   "q": "Debounce in React?",
@@ -2667,7 +2844,8 @@
    "r67"
   ],
   "t": "Show useMemo or a hook.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r179": {
   "q": "Throttle in React?",
@@ -2682,7 +2860,8 @@
    "r93"
   ],
   "t": "Give scroll as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r180": {
   "q": "Cleanup issues?",
@@ -2697,7 +2876,8 @@
    "r174"
   ],
   "t": "Name what to clean up.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r181": {
   "q": "Build a counter app",
@@ -2712,7 +2892,8 @@
    "r68"
   ],
   "t": "Keep it small and clean.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r182": {
   "q": "Build a todo app",
@@ -2727,7 +2908,8 @@
    "r195"
   ],
   "t": "Show add, toggle and delete immutably.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r183": {
   "q": "Search with debounce",
@@ -2742,7 +2924,8 @@
    "r128"
   ],
   "t": "Mention cancelling old requests.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r184": {
   "q": "Infinite scroll logic",
@@ -2757,7 +2940,8 @@
    "j46"
   ],
   "t": "Mention a sentinel element.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r185": {
   "q": "Pagination implementation",
@@ -2772,7 +2956,8 @@
    "r140"
   ],
   "t": "Compare offset and cursor pagination.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r186": {
   "q": "Form validation logic",
@@ -2787,7 +2972,8 @@
    "r25"
   ],
   "t": "Mention accessible errors.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r187": {
   "q": "Modal component",
@@ -2802,7 +2988,8 @@
    "hc49"
   ],
   "t": "Mention portals and the dialog element.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r188": {
   "q": "Tabs component",
@@ -2817,7 +3004,8 @@
    "r190"
   ],
   "t": "Mention ARIA roles.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r189": {
   "q": "Accordion component",
@@ -2832,7 +3020,8 @@
    "r187"
   ],
   "t": "Mention the details element.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r190": {
   "q": "Dropdown menu",
@@ -2847,7 +3036,8 @@
    "r168"
   ],
   "t": "Mention focus management.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r191": {
   "q": "Dark mode toggle",
@@ -2862,7 +3052,8 @@
    "hc94"
   ],
   "t": "Use system preference plus override.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r192": {
   "q": "API fetch + loader",
@@ -2877,7 +3068,8 @@
    "r194"
   ],
   "t": "Show all three states.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r193": {
   "q": "Error Boundary implementation",
@@ -2892,7 +3084,8 @@
    "r4"
   ],
   "t": "Show a class implementation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r194": {
   "q": "Custom hook (useFetch)",
@@ -2907,7 +3100,8 @@
    "r140"
   ],
   "t": "Return data, error and loading.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r195": {
   "q": "useLocalStorage hook",
@@ -2922,7 +3116,8 @@
    "j91"
   ],
   "t": "Handle JSON errors.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r196": {
   "q": "Optimized list rendering",
@@ -2937,7 +3132,8 @@
    "r184"
   ],
   "t": "Mention windowing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r197": {
   "q": "Drag and drop basics",
@@ -2952,7 +3148,8 @@
    "r15"
   ],
   "t": "Mention a library like dnd-kit.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r198": {
   "q": "Authentication flow",
@@ -2967,7 +3164,8 @@
    "n111"
   ],
   "t": "Describe the full flow.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r199": {
   "q": "Role-based routing",
@@ -2982,7 +3180,8 @@
    "n120"
   ],
   "t": "Check roles on the server too.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  },
  "r200": {
   "q": "Mini Dashboard app",
@@ -2997,6 +3196,7 @@
    "r196"
   ],
   "t": "Describe the component layout first.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-bugs-coding"
  }
 }

@@ -7,7 +7,8 @@ import { Breadcrumbs, SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { Markdown } from "@/components/devqna/Markdown";
 import { CodePanel } from "@/components/devqna/CodePanel";
 import { SITE, abs, socialMeta } from "@/lib/site";
-import { breadcrumb, graph, ids, webPage } from "@/lib/schema";
+import { breadcrumb, graph, ids, person, webPage } from "@/lib/schema";
+import { DEFAULT_AUTHOR, authorBySlug, authorPath } from "@/data/authors";
 import {
   BASE,
   TOPIC_INFO,
@@ -70,9 +71,16 @@ export default async function QuestionPage({ params }: Props) {
   const stage = q.topic === "ai-agents" ? stageOf(q.id) : undefined;
   // same date as the sitemap lastmod and the JSON-LD dateModified
   const { published, modified } = questionDates(q);
+  const author = authorBySlug(q.author ?? DEFAULT_AUTHOR)!;
+  const reviewer = q.reviewedBy ? authorBySlug(q.reviewedBy) : undefined;
 
   const schema = graph(
-    webPage({ path, name: q.question, description, mainEntity: articleId, about: [label], imagePath: `${path}/opengraph-image` }),
+    {
+      ...webPage({ path, name: q.question, description, mainEntity: articleId, about: [label], imagePath: `${path}/opengraph-image` }),
+      ...(reviewer ? { reviewedBy: { "@id": ids.person(reviewer.slug) } } : {}),
+    },
+    person(author),
+    ...(reviewer && reviewer.slug !== author.slug ? [person(reviewer)] : []),
     breadcrumb(path, [
       { name: "Interview questions", path: BASE },
       { name: label, path: topicPath(q.topic) },
@@ -94,7 +102,7 @@ export default async function QuestionPage({ params }: Props) {
       ...(modified ? { dateModified: modified } : {}),
       inLanguage: "en",
       isAccessibleForFree: true,
-      author: { "@id": ids.organization },
+      author: { "@id": ids.person(author.slug) },
       publisher: { "@id": ids.organization },
       isPartOf: { "@id": ids.website },
     }
@@ -118,13 +126,28 @@ export default async function QuestionPage({ params }: Props) {
               {label}
             </Link>
             <span className={cn("px-2.5 py-1 rounded-full border-2 border-[#0b1020]", DIFF_CHIP[q.difficulty])}>{q.difficulty}</span>
-            {modified && (
-              <span className="text-slate-600 font-semibold">
-                Last updated <time dateTime={modified}>{formatDate(modified)}</time>
-              </span>
-            )}
           </div>
           <h1 className="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight leading-[1.12]">{q.question}</h1>
+          <p className="mt-3 text-sm text-slate-600">
+            Written by{" "}
+            <Link href={authorPath(author.slug)} rel="author" className="font-bold text-[#0b1020] underline decoration-yellow-300 decoration-2 underline-offset-2 hover:decoration-[#2b4bff]">
+              {author.name}
+            </Link>
+            {reviewer && (
+              <>
+                {" · Reviewed by "}
+                <Link href={authorPath(reviewer.slug)} className="font-bold text-[#0b1020] underline decoration-yellow-300 decoration-2 underline-offset-2 hover:decoration-[#2b4bff]">
+                  {reviewer.name}
+                </Link>
+              </>
+            )}
+            {modified && (
+              <>
+                {" · Last updated "}
+                <time dateTime={modified}>{formatDate(modified)}</time>
+              </>
+            )}
+          </p>
 
           {stage && (
             <Link

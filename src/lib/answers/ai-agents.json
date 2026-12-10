@@ -13,7 +13,8 @@
    "ai10"
   ],
   "t": "Define it in one line (a transformer trained to predict the next token), then connect that to one practical consequence like hallucinations.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai2": {
   "q": "What are tokens, and why do they matter?",
@@ -29,7 +30,8 @@
    "ai1"
   ],
   "t": "Tie tokens to three things interviewers care about: cost, latency and the context window.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai3": {
   "q": "How does self-attention in a transformer work?",
@@ -45,7 +47,8 @@
    "ai26"
   ],
   "t": "Write the formula softmax(QKᵀ/√d)·V and explain each part in plain words; that shows understanding without a long lecture.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai4": {
   "q": "What is a context window?",
@@ -61,7 +64,8 @@
    "ai18"
   ],
   "t": "Mention a concrete strategy for long inputs, such as retrieval or summarising old turns, not just the window size.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai5": {
   "q": "What do temperature, top-p and top-k control?",
@@ -77,7 +81,8 @@
    "ai41"
   ],
   "t": "Give a rule of thumb per task: low for extraction and code, moderate for chat, higher for brainstorming.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai6": {
   "q": "How are LLMs trained? Explain pre-training, fine-tuning and RLHF.",
@@ -93,7 +98,8 @@
    "ai7"
   ],
   "t": "Lay out the three stages in order with one sentence each, then say which one an app team would realistically use.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai7": {
   "q": "What are hallucinations, and how do you reduce them?",
@@ -109,7 +115,8 @@
    "ai13"
   ],
   "t": "Answer with layers: grounding with retrieval, permission to abstain, citations you verify, and evals that measure the rate.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai8": {
   "q": "What are embeddings, and how is similarity measured?",
@@ -125,7 +132,8 @@
    "ai27"
   ],
   "t": "Explain with an example: \"refund policy\" and \"how do I get my money back\" land close together even with no shared words.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai9": {
   "q": "What is the KV cache, and why does it speed up inference?",
@@ -141,7 +149,8 @@
    "ai4"
   ],
   "t": "Contrast generating token 500 with and without the cache, then mention memory as the trade-off.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai10": {
   "q": "Prompting, RAG or fine-tuning: when do you use each?",
@@ -157,7 +166,8 @@
    "ai6"
   ],
   "t": "Give the order you'd try them in (prompt, then RAG, then fine-tune) and a sign that tells you to move to the next step.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-llm-fundamentals"
  },
  "ai11": {
   "q": "What is prompt engineering, and which techniques matter most?",
@@ -173,7 +183,8 @@
    "ai17"
   ],
   "t": "Name a few techniques you have used (clear roles, examples, structured output, step-by-step reasoning) and how you measured the improvement.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai12": {
   "q": "What is the difference between zero-shot and few-shot prompting?",
@@ -189,7 +200,8 @@
    "ai10"
   ],
   "t": "Say when you'd switch: zero-shot for clear tasks, few-shot when the format or judgement is hard to describe in words.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai13": {
   "q": "What is chain-of-thought prompting?",
@@ -205,7 +217,8 @@
    "ai38"
   ],
   "t": "Mention that reasoning models now do this internally, so explicit \"think step by step\" prompts matter less with them.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai14": {
   "q": "What is self-consistency in LLM reasoning?",
@@ -221,7 +234,8 @@
    "ai39"
   ],
   "t": "Describe it as \"sample several reasoning paths, take the majority answer\" and give a task where it pays off, like maths.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai15": {
   "q": "What is a system prompt, and how do message roles work?",
@@ -237,7 +251,8 @@
    "ai46"
   ],
   "t": "Explain the roles (system, user, assistant, tool) and where you'd put rules, data and tool output.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai16": {
   "q": "How do you get reliable structured (JSON) output from an LLM?",
@@ -253,7 +268,8 @@
    "ai5"
   ],
   "t": "Show the pipeline: schema in the request, validation on the way out, one retry with the error message, then a fallback.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai17": {
   "q": "What is prompt injection, and how do you defend against it?",
@@ -269,7 +285,8 @@
    "ai45"
   ],
   "t": "Talk about limiting what the model can do (least privilege, human approval) rather than trying to make it immune.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai18": {
   "q": "What is prompt caching, and how do you use it well?",
@@ -285,7 +302,8 @@
    "ai47"
   ],
   "t": "Describe the layout: system prompt and tools first, documents next, the user's question last, and measure the hit rate.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai19": {
   "q": "What are reasoning models and \"extended thinking\"?",
@@ -301,7 +319,8 @@
    "ai5"
   ],
   "t": "Give an example task that needs it (multi-step planning or maths) and one that doesn't (tagging support tickets).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai20": {
   "q": "Why stream LLM responses, and how do you do it?",
@@ -317,7 +336,8 @@
    "n58"
   ],
   "t": "Mention time to first token as the user-facing metric streaming improves, even though total time stays the same.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-prompting"
  },
  "ai21": {
   "q": "What is Retrieval-Augmented Generation (RAG)?",
@@ -333,7 +353,8 @@
    "ai28"
   ],
   "t": "Draw the pipeline (ingest, chunk, embed, retrieve, generate) and point to where each kind of failure happens.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai22": {
   "q": "How do you chunk documents for RAG?",
@@ -349,7 +370,8 @@
    "ai25"
   ],
   "t": "Say you'd pick chunk size by measuring retrieval quality on real questions, not by guessing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai23": {
   "q": "What is a vector database, and how does approximate nearest-neighbour search work?",
@@ -365,7 +387,8 @@
    "ai47"
   ],
   "t": "Mention one index type (like HNSW) and the speed versus recall trade-off it controls.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai24": {
   "q": "What are hybrid search and reranking, and why do they improve RAG?",
@@ -381,7 +404,8 @@
    "ai8"
   ],
   "t": "Explain why the two searches complement each other, with an example query where vectors alone fail.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai25": {
   "q": "How do you evaluate a RAG system?",
@@ -397,7 +421,8 @@
    "ai49"
   ],
   "t": "Name a metric for each stage, such as recall@k for retrieval and faithfulness for answers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai26": {
   "q": "What is the \"lost in the middle\" problem?",
@@ -413,7 +438,8 @@
    "ai21"
   ],
   "t": "Give the practical fix: retrieve fewer, better chunks and order them by relevance.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai27": {
   "q": "What are query rewriting and HyDE in retrieval?",
@@ -429,7 +455,8 @@
    "ai35"
   ],
   "t": "Use a chat follow-up like \"what about the pro plan?\" to show why rewriting into a standalone question helps.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai28": {
   "q": "How do you make an LLM cite its sources reliably?",
@@ -445,7 +472,8 @@
    "ai41"
   ],
   "t": "Describe a check in code that rejects or flags answers whose citations don't match retrieved text.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai29": {
   "q": "What is LoRA and parameter-efficient fine-tuning (PEFT)?",
@@ -461,7 +489,8 @@
    "ai41"
   ],
   "t": "Explain why it is cheap: few trainable parameters, small adapter files, and one base model serving many adapters.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai30": {
   "q": "How does DPO differ from RLHF?",
@@ -477,7 +506,8 @@
    "ai1"
   ],
   "t": "Contrast the pipelines in two lines: RLHF trains a reward model then optimises with RL; DPO optimises on the pairs directly.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-rag"
  },
  "ai31": {
   "q": "What is an AI agent, and how is it different from a workflow?",
@@ -493,7 +523,8 @@
    "ai42"
   ],
   "t": "Define the difference: in a workflow your code decides the steps; in an agent the model decides them.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai32": {
   "q": "How does tool use (function calling) work?",
@@ -509,7 +540,8 @@
    "ai17"
   ],
   "t": "Walk through one round trip: tool schema in, model requests a call, your code runs it, the result goes back, the model answers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai33": {
   "q": "What is the ReAct pattern?",
@@ -525,7 +557,8 @@
    "ai39"
   ],
   "t": "Name the cycle (reason, act, observe) and say how modern tool-calling APIs implement it natively.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai34": {
   "q": "How do you implement an agent loop?",
@@ -541,7 +574,8 @@
    "ai45"
   ],
   "t": "Sketch the loop in pseudocode: call model, if it asks for tools run them and append results, otherwise return the answer.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai35": {
   "q": "How does memory work in AI agents?",
@@ -557,7 +591,8 @@
    "ai8"
   ],
   "t": "Separate short-term memory (the context window) from long-term memory (stored and retrieved), with one example of each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai36": {
   "q": "What is the Model Context Protocol (MCP)?",
@@ -573,7 +608,8 @@
    "ai31"
   ],
   "t": "Compare it to a USB-C port for AI apps, then name its parts: hosts, clients and servers exposing tools, resources and prompts.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai37": {
   "q": "How do multi-agent systems work, and when should you use one?",
@@ -589,7 +625,8 @@
    "ai48"
   ],
   "t": "Give a case where it helps, such as parallel research across many sources, and a case where it doesn't.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai38": {
   "q": "What planning strategies do agents use?",
@@ -605,7 +642,8 @@
    "ai34"
   ],
   "t": "Contrast plan-then-execute with step-by-step ReAct and say when you'd pick each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai39": {
   "q": "What is reflection or self-critique in agents?",
@@ -621,7 +659,8 @@
    "ai49"
   ],
   "t": "Mention that reflection works best with an external signal, such as failing tests for generated code.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai40": {
   "q": "What are the common agentic workflow patterns?",
@@ -637,7 +676,8 @@
    "ai43"
   ],
   "t": "List a few patterns (prompt chaining, routing, parallelisation, orchestrator-workers, evaluator-optimiser) and give a use for each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-agents"
  },
  "ai41": {
   "q": "How do you evaluate LLM applications?",
@@ -653,7 +693,8 @@
    "ai7"
   ],
   "t": "Describe your eval loop: collect failures from production, add them to the test set, rerun before each release.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai42": {
   "q": "How do you make AI agents safe in production?",
@@ -669,7 +710,8 @@
    "ai50"
   ],
   "t": "Organise your answer as layers: input checks, least-privilege tools, human approval, output checks and monitoring.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai43": {
   "q": "How do you reduce the cost and latency of an LLM app?",
@@ -685,7 +727,8 @@
    "ai19"
   ],
   "t": "Give three concrete levers, such as model routing, prompt caching and streaming, with the metric each improves.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai44": {
   "q": "How do you handle rate limits, retries and errors with LLM APIs?",
@@ -701,7 +744,8 @@
    "ai16"
   ],
   "t": "Name the status codes you'd retry (429, 5xx, overloaded) and those you wouldn't (400, 401).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai45": {
   "q": "How do you monitor and debug LLM apps and agents in production?",
@@ -717,7 +761,8 @@
    "ai43"
   ],
   "t": "Describe a trace view of one agent run and how you'd use it to find the failing step.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai46": {
   "q": "What is context engineering, and how do you manage context in long-running agents?",
@@ -733,7 +778,8 @@
    "ai34"
   ],
   "t": "Frame it as deciding what the model sees at each step: instructions, the right tools, retrieved facts and a compact history.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai47": {
   "q": "How is LLM inference optimised for serving at scale?",
@@ -749,7 +795,8 @@
    "ai18"
   ],
   "t": "Name a few techniques (continuous batching, quantisation, speculative decoding, paged KV cache) and what each improves.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai48": {
   "q": "How are AI agents benchmarked?",
@@ -765,7 +812,8 @@
    "ai31"
   ],
   "t": "Say you'd build a small benchmark from your own real tasks alongside public ones.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai49": {
   "q": "How do you test code that calls an LLM?",
@@ -781,7 +829,8 @@
    "ai45"
   ],
   "t": "Split it into two layers: deterministic unit tests with mocks, and evals with the real model.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  },
  "ai50": {
   "q": "System design: how would you build an AI customer-support agent?",
@@ -797,6 +846,7 @@
    "ai45"
   ],
   "t": "Structure the answer: requirements, architecture, safety, evaluation, then cost and latency.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-production"
  }
 }

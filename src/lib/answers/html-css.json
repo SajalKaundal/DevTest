@@ -12,7 +12,8 @@
    "hc50"
   ],
   "t": "Mention structure, semantics and accessibility.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc2": {
   "q": "What is the structure of an HTML document?",
@@ -27,7 +28,8 @@
    "hc10"
   ],
   "t": "Write the minimal document from memory.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc3": {
   "q": "What is <!DOCTYPE html>?",
@@ -42,7 +44,8 @@
    "hc1"
   ],
   "t": "Explain quirks versus standards mode.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc4": {
   "q": "Difference between HTML4 and HTML5?",
@@ -57,7 +60,8 @@
    "hc29"
   ],
   "t": "Name semantic tags, media and new input types.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc5": {
   "q": "What are semantic tags?",
@@ -72,7 +76,8 @@
    "hc7"
   ],
   "t": "Tie semantics to accessibility and SEO.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc6": {
   "q": "Examples of semantic elements?",
@@ -87,7 +92,8 @@
    "hc34"
   ],
   "t": "Sketch a page outline with semantic tags.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc7": {
   "q": "What is <div> vs <span>?",
@@ -102,7 +108,8 @@
    "hc31"
   ],
   "t": "Contrast block and inline defaults.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc8": {
   "q": "What is a block vs inline element?",
@@ -117,7 +124,8 @@
    "hc57"
   ],
   "t": "Mention inline-block.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc9": {
   "q": "What is the <meta> tag?",
@@ -132,7 +140,8 @@
    "hc12"
   ],
   "t": "Name charset, viewport and description.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc10": {
   "q": "What is the viewport meta tag?",
@@ -147,7 +156,8 @@
    "hc9"
   ],
   "t": "Write the standard tag.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc11": {
   "q": "What is <head> vs <body>?",
@@ -162,7 +172,8 @@
    "hc14"
   ],
   "t": "Say what belongs in each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc12": {
   "q": "What is the <title> tag?",
@@ -177,7 +188,8 @@
    "hc11"
   ],
   "t": "Mention search results and tabs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc13": {
   "q": "What is the <link> tag?",
@@ -192,7 +204,8 @@
    "hc52"
   ],
   "t": "Name stylesheet, icon, preload and canonical.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc14": {
   "q": "What is the <script> tag?",
@@ -207,7 +220,8 @@
    "j136"
   ],
   "t": "Mention type=\"module\".",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc15": {
   "q": "Difference: defer vs async?",
@@ -222,7 +236,8 @@
    "j137"
   ],
   "t": "Draw the timing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc16": {
   "q": "What is the <img> tag?",
@@ -237,7 +252,8 @@
    "hc41"
   ],
   "t": "Mention alt, sizes and lazy loading.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc17": {
   "q": "What is the alt attribute?",
@@ -252,7 +268,8 @@
    "hc34"
   ],
   "t": "Explain decorative versus informative images.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc18": {
   "q": "What is the <a> tag?",
@@ -267,7 +284,8 @@
    "hc49"
   ],
   "t": "Mention descriptive link text.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc19": {
   "q": "Difference: absolute vs relative URL?",
@@ -282,7 +300,8 @@
    "j97"
   ],
   "t": "Give an example of each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc20": {
   "q": "What is the <form> element?",
@@ -297,7 +316,8 @@
    "hc22"
   ],
   "t": "Mention method and action.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc21": {
   "q": "What are form elements?",
@@ -312,7 +332,8 @@
    "hc47"
   ],
   "t": "List common elements.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc22": {
   "q": "What are input types?",
@@ -327,7 +348,8 @@
    "hc24"
   ],
   "t": "Name a few types.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc23": {
   "q": "What is the label tag?",
@@ -342,7 +364,8 @@
    "hc20"
   ],
   "t": "Show for and id.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc24": {
   "q": "What is the placeholder attribute?",
@@ -357,7 +380,8 @@
    "hc22"
   ],
   "t": "Explain why labels matter.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc25": {
   "q": "What is the required attribute?",
@@ -372,7 +396,8 @@
    "hc24"
   ],
   "t": "Mention server validation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc26": {
   "q": "What is the pattern attribute?",
@@ -387,7 +412,8 @@
    "hc24"
   ],
   "t": "Give a pattern example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-html-basics"
  },
  "hc27": {
   "q": "What is the <table> structure?",
@@ -402,7 +428,8 @@
    "hc32"
   ],
   "t": "Name thead, tbody, th.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc28": {
   "q": "What is an <iframe>?",
@@ -417,7 +444,8 @@
    "hc30"
   ],
   "t": "Mention security attributes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc29": {
   "q": "What is <canvas>?",
@@ -432,7 +460,8 @@
    "hc44"
   ],
   "t": "Compare with SVG.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc30": {
   "q": "What is <svg>?",
@@ -447,7 +476,8 @@
    "hc16"
   ],
   "t": "Explain when SVG wins.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc31": {
   "q": "What is accessibility (a11y)?",
@@ -462,7 +492,8 @@
    "hc17"
   ],
   "t": "Name keyboard, contrast and semantics.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc32": {
   "q": "What is ARIA?",
@@ -477,7 +508,8 @@
    "hc5"
   ],
   "t": "Quote \"no ARIA is better than bad ARIA\".",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc33": {
   "q": "What is aria-label?",
@@ -492,7 +524,8 @@
    "hc17"
   ],
   "t": "Use icon buttons as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc34": {
   "q": "What is SEO in HTML?",
@@ -507,7 +540,8 @@
    "hc17"
   ],
   "t": "Mention titles, headings and semantic HTML.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc35": {
   "q": "What is a meta description?",
@@ -522,7 +556,8 @@
    "hc36"
   ],
   "t": "Aim for 140 to 155 characters.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc36": {
   "q": "What is a favicon?",
@@ -537,7 +572,8 @@
    "hc30"
   ],
   "t": "Mention SVG and PNG icons.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc37": {
   "q": "What is a data-* attribute?",
@@ -552,7 +588,8 @@
    "j89"
   ],
   "t": "Show dataset access.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc38": {
   "q": "What is contenteditable?",
@@ -567,7 +604,8 @@
    "j87"
   ],
   "t": "Mention sanitising.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc39": {
   "q": "What is draggable?",
@@ -582,7 +620,8 @@
    "hc37"
   ],
   "t": "Name drag events.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc40": {
   "q": "What is lazy loading (loading='lazy')?",
@@ -597,7 +636,8 @@
    "hc42"
   ],
   "t": "Mention LCP.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc41": {
   "q": "What is the <picture> tag?",
@@ -612,7 +652,8 @@
    "hc89"
   ],
   "t": "Use art direction as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc42": {
   "q": "What are responsive images?",
@@ -627,7 +668,8 @@
    "hc86"
   ],
   "t": "Mention srcset and sizes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc43": {
   "q": "What is srcset?",
@@ -642,7 +684,8 @@
    "hc40"
   ],
   "t": "Explain how browsers choose.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc44": {
   "q": "What is the <video> tag?",
@@ -657,7 +700,8 @@
    "hc29"
   ],
   "t": "Mention track elements.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc45": {
   "q": "What is the <audio> tag?",
@@ -672,7 +716,8 @@
    "hc46"
   ],
   "t": "Name key attributes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc46": {
   "q": "What is the <progress> tag?",
@@ -687,7 +732,8 @@
    "hc45"
   ],
   "t": "Contrast with meter.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc47": {
   "q": "What is <details> and <summary>?",
@@ -702,7 +748,8 @@
    "hc32"
   ],
   "t": "Mention it's accessible by default.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc48": {
   "q": "What is <noscript>?",
@@ -717,7 +764,8 @@
    "hc4"
   ],
   "t": "Explain when it shows.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc49": {
   "q": "What is tabindex?",
@@ -732,7 +780,8 @@
    "hc23"
   ],
   "t": "Explain 0 and -1.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc50": {
   "q": "What is the DOM?",
@@ -747,7 +796,8 @@
    "j88"
   ],
   "t": "Describe the tree.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-html-advanced"
  },
  "hc51": {
   "q": "What is CSS?",
@@ -762,7 +812,8 @@
    "hc57"
   ],
   "t": "Mention the cascade.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc52": {
   "q": "Types of CSS (inline, internal, external)?",
@@ -777,7 +828,8 @@
    "hc97"
   ],
   "t": "Rank them by specificity.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc53": {
   "q": "What is a selector?",
@@ -792,7 +844,8 @@
    "hc56"
   ],
   "t": "Give examples.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc54": {
   "q": "Types of selectors?",
@@ -807,7 +860,8 @@
    "hc92"
   ],
   "t": "Name a few types.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc55": {
   "q": "What is specificity?",
@@ -822,7 +876,8 @@
    "hc54"
   ],
   "t": "Calculate an example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc56": {
   "q": "What is !important?",
@@ -837,7 +892,8 @@
    "hc96"
   ],
   "t": "Give a valid use.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc57": {
   "q": "What is the box model?",
@@ -852,7 +908,8 @@
    "hc90"
   ],
   "t": "Draw the four layers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc58": {
   "q": "Difference: margin vs padding?",
@@ -867,7 +924,8 @@
    "hc81"
   ],
   "t": "Explain margin collapse.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc59": {
   "q": "What is a border?",
@@ -882,7 +940,8 @@
    "hc69"
   ],
   "t": "Mention shorthand.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc60": {
   "q": "What is the display property?",
@@ -897,7 +956,8 @@
    "hc81"
   ],
   "t": "Name common values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc61": {
   "q": "Block vs inline vs inline-block?",
@@ -912,7 +972,8 @@
    "hc57"
   ],
   "t": "Compare width and margin behaviour.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc62": {
   "q": "What is visibility vs display?",
@@ -927,7 +988,8 @@
    "hc98"
   ],
   "t": "Compare the three ways to hide.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc63": {
   "q": "What is overflow?",
@@ -942,7 +1004,8 @@
    "hc87"
   ],
   "t": "Name auto, hidden and clip.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc64": {
   "q": "What is position?",
@@ -957,7 +1020,8 @@
    "hc81"
   ],
   "t": "Explain containing blocks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc65": {
   "q": "Position types?",
@@ -972,7 +1036,8 @@
    "hc81"
   ],
   "t": "Name all five.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc66": {
   "q": "What is z-index?",
@@ -987,7 +1052,8 @@
    "hc100"
   ],
   "t": "Explain stacking contexts.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc67": {
   "q": "What is float?",
@@ -1002,7 +1068,8 @@
    "hc82"
   ],
   "t": "Mention text wrap as the remaining use.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc68": {
   "q": "What is clear?",
@@ -1017,7 +1084,8 @@
    "hc60"
   ],
   "t": "Mention flow-root.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc69": {
   "q": "What is opacity?",
@@ -1032,7 +1100,8 @@
    "hc66"
   ],
   "t": "Note it creates a stacking context.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc70": {
   "q": "What are background properties?",
@@ -1047,7 +1116,8 @@
    "hc90"
   ],
   "t": "Name size, position and repeat.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc71": {
   "q": "What are color formats?",
@@ -1062,7 +1132,8 @@
    "hc69"
   ],
   "t": "Mention modern spaces like oklch.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc72": {
   "q": "What are font properties?",
@@ -1077,7 +1148,8 @@
    "n126"
   ],
   "t": "Mention font-display.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc73": {
   "q": "What is text-align?",
@@ -1092,7 +1164,8 @@
    "hc76"
   ],
   "t": "Mention logical values like start.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc74": {
   "q": "What is line-height?",
@@ -1107,7 +1180,8 @@
    "hc73"
   ],
   "t": "Recommend around 1.5 for body text.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc75": {
   "q": "What is letter-spacing?",
@@ -1122,7 +1196,8 @@
    "hc73"
   ],
   "t": "Use em units.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-css-fundamentals"
  },
  "hc76": {
   "q": "What is Flexbox?",
@@ -1137,7 +1212,8 @@
    "hc82"
   ],
   "t": "Name main properties.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc77": {
   "q": "Main axis vs cross axis?",
@@ -1152,7 +1228,8 @@
    "hc80"
   ],
   "t": "Draw both axes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc78": {
   "q": "What is justify-content?",
@@ -1167,7 +1244,8 @@
    "hc80"
   ],
   "t": "Name the values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc79": {
   "q": "What is align-items?",
@@ -1182,7 +1260,8 @@
    "hc81"
   ],
   "t": "Show centering.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc80": {
   "q": "flex-grow, flex-shrink, flex-basis?",
@@ -1197,7 +1276,8 @@
    "hc77"
   ],
   "t": "Explain `flex: 1`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc81": {
   "q": "What is CSS Grid?",
@@ -1212,7 +1292,8 @@
    "hc90"
   ],
   "t": "Show repeat(auto-fit, minmax()).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc82": {
   "q": "Grid vs Flexbox?",
@@ -1227,7 +1308,8 @@
    "hc80"
   ],
   "t": "Use content-first versus layout-first.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc83": {
   "q": "What is a media query?",
@@ -1242,7 +1324,8 @@
    "hc87"
   ],
   "t": "Mention container queries.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc84": {
   "q": "What are breakpoints?",
@@ -1257,7 +1340,8 @@
    "hc81"
   ],
   "t": "Set them where content breaks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc85": {
   "q": "What is mobile-first design?",
@@ -1272,7 +1356,8 @@
    "hc10"
   ],
   "t": "Use min-width queries.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc86": {
   "q": "What is responsive design?",
@@ -1287,7 +1372,8 @@
    "hc42"
   ],
   "t": "Name fluid grids, images and queries.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc87": {
   "q": "What are viewport units (vh, vw)?",
@@ -1302,7 +1388,8 @@
    "hc83"
   ],
   "t": "Mention dvh and svh.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc88": {
   "q": "What is rem vs em?",
@@ -1317,7 +1404,8 @@
    "hc86"
   ],
   "t": "Default to rem.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc89": {
   "q": "What is object-fit?",
@@ -1332,7 +1420,8 @@
    "hc70"
   ],
   "t": "Compare values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc90": {
   "q": "What is aspect-ratio?",
@@ -1347,7 +1436,8 @@
    "hc81"
   ],
   "t": "Mention layout shift.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc91": {
   "q": "What are CSS preprocessors (SASS)?",
@@ -1362,7 +1452,8 @@
    "hc95"
   ],
   "t": "Note native CSS now has nesting and variables.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc92": {
   "q": "What is nesting in CSS?",
@@ -1377,7 +1468,8 @@
    "hc54"
   ],
   "t": "Mention native nesting.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc93": {
   "q": "What are variables in CSS?",
@@ -1392,7 +1484,8 @@
    "n151"
   ],
   "t": "Explain runtime values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc94": {
   "q": "What are CSS custom properties?",
@@ -1407,7 +1500,8 @@
    "hc71"
   ],
   "t": "Show theming.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc95": {
   "q": "What is BEM methodology?",
@@ -1422,7 +1516,8 @@
    "hc97"
   ],
   "t": "Explain block, element, modifier.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc96": {
   "q": "What are CSS Modules?",
@@ -1437,7 +1532,8 @@
    "hc52"
   ],
   "t": "Explain scoping.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc97": {
   "q": "What is Tailwind CSS?",
@@ -1452,7 +1548,8 @@
    "hc93"
   ],
   "t": "Discuss trade-offs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc98": {
   "q": "What is animation in CSS?",
@@ -1467,7 +1564,8 @@
    "hc31"
   ],
   "t": "Explain keyframes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc99": {
   "q": "What is transition?",
@@ -1482,7 +1580,8 @@
    "hc66"
   ],
   "t": "Name duration and easing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  },
  "hc100": {
   "q": "What is transform?",
@@ -1497,6 +1596,7 @@
    "hc64"
   ],
   "t": "Mention GPU-friendly animation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-css-layout-modern"
  }
 }

@@ -6,6 +6,7 @@ import { ALL_QUESTIONS } from "@/lib/questions";
 import { BASE, CANONICAL_TWIN, TOPIC_IDS, lastModifiedOf, questionPath, questionsIn, questionsInPage, topicPageCount, topicPagePath } from "@/lib/question-pages";
 import type { Question } from "@/lib/questions";
 import { isRedirectedPath } from "@/lib/redirects";
+import { AUTHORS, authorPath } from "@/data/authors";
 
 /**
  * Generated once at build time.
@@ -100,7 +101,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // duplicates canonicalise to their React Hooks twin, which is listed under its own date
     ...ALL_QUESTIONS.filter((q) => !CANONICAL_TWIN[q.id]).map((q) => content(questionPath(q), [q], 0.7, "monthly")),
     page("/ai-agents", ["src/app/ai-agents", "src/lib/ai-path.ts", "content/answers/ai-agents"], 0.8, "weekly"),
-    page("/about", ["src/app/about"], 0.5, "monthly"),
+    page("/about", ["src/app/about", "src/data/authors.ts"], 0.5, "monthly"),
+    // author pages list the questions each author wrote, so they carry the newest of those dates
+    ...AUTHORS.map((a) => content(authorPath(a.slug), ALL_QUESTIONS.filter((q) => q.author === a.slug), 0.5, "monthly")),
+    page("/contact", ["src/app/contact", "src/data/authors.ts"], 0.3, "yearly"),
     page("/privacy", ["src/app/privacy", "src/components/LegalPage.tsx"], 0.2, "yearly"),
     page("/terms", ["src/app/terms", "src/components/LegalPage.tsx"], 0.2, "yearly"),
     page("/docbar", ["src/app/docbar", "src/app/docData.ts"], 0.5, "monthly"),

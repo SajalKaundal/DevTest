@@ -16,11 +16,15 @@ import {
   topicPagePath,
   topicPath,
   topicSummary,
+  featuredIn,
+  groupBySubtopic,
 } from "@/lib/question-pages";
 import type { Topic } from "@/lib/topics";
 import { cn } from "@/lib/utils";
 import { AI_PATH } from "@/lib/ai-path";
 import { TOPIC_INTROS } from "@/lib/page-intros";
+
+const paragraphs = (text: string) => text.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
 
 const DIFF_CHIP = { Easy: "bg-emerald-300", Medium: "bg-amber-300", Hard: "bg-rose-400" } as const;
 
@@ -34,6 +38,8 @@ export function TopicHubView({ topic, page }: { topic: Topic; page: number }) {
   const title = page <= 1 ? `${label} interview questions and answers` : `${label} interview questions — Page ${page} of ${totalPages}`;
   const description = topicSummary(topic, page);
   const listId = `${abs(path)}#questions`;
+  const featured = featuredIn(topic);
+  const groups = groupBySubtopic(items);
 
   const trail =
     page <= 1
@@ -89,7 +95,10 @@ export function TopicHubView({ topic, page }: { topic: Topic; page: number }) {
           {page <= 1 ? `${all.length} ${label} interview questions and answers` : `${label} interview questions (${startIdx + 1}–${startIdx + items.length} of ${all.length})`}
         </h1>
         <p className="mt-4 text-lg text-slate-700 max-w-2xl leading-relaxed">{blurb}</p>
-        {page <= 1 && TOPIC_INTROS[topic] && <p className="mt-3 text-slate-700 max-w-2xl leading-relaxed">{TOPIC_INTROS[topic]}</p>}
+        {page <= 1 &&
+          paragraphs(TOPIC_INTROS[topic]).map((p, i) => (
+            <p key={i} className="mt-3 text-slate-700 max-w-2xl leading-relaxed">{p}</p>
+          ))}
 
         {topic === "ai-agents" && page <= 1 && (
           <Link
@@ -119,26 +128,59 @@ export function TopicHubView({ topic, page }: { topic: Topic; page: number }) {
           </div>
         </div>
 
+        {page <= 1 && featured.length > 0 && (
+          <section className="mt-10 max-w-4xl" aria-labelledby="start-here">
+            <h2 id="start-here" className="text-2xl font-extrabold">Start here</h2>
+            <p className="mt-1 text-slate-600">The {label} questions to know first.</p>
+            <ol className="mt-4 grid gap-2.5 sm:grid-cols-2">
+              {featured.map((q) => (
+                <li key={q.id}>
+                  <Link
+                    href={questionPath(q)}
+                    className="h-full flex items-start gap-3 p-3.5 rounded-xl border-2 border-[#0b1020] bg-yellow-100 hover:bg-yellow-200 transition-colors"
+                  >
+                    <span className="flex-1 font-bold leading-snug">{q.question}</span>
+                    <span className={cn("shrink-0 text-[11px] font-bold rounded-full px-2 py-0.5 border border-[#0b1020]", DIFF_CHIP[q.difficulty])}>
+                      {q.difficulty}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+
         {totalPages > 1 && <PaginationNav topic={topic} page={page} pageNumbers={pageNumbers} className="mt-8" />}
 
-        <section className="mt-8" aria-label={`Questions ${startIdx + 1} to ${startIdx + items.length}`}>
-          <ol className="grid gap-2.5 md:grid-cols-2" start={startIdx + 1}>
-            {items.map((q, i) => (
-              <li key={q.id}>
-                <Link
-                  href={questionPath(q)}
-                  className="h-full flex items-start gap-3 p-3.5 rounded-xl border-2 border-[#0b1020]/15 bg-white hover:border-[#0b1020] hover:bg-yellow-50 transition-colors"
-                >
-                  <span className="font-code text-xs font-bold text-slate-400 mt-1 tabular-nums w-8 shrink-0">{startIdx + i + 1}</span>
-                  <span className="flex-1 font-semibold leading-snug">{q.question}</span>
-                  <span className={cn("shrink-0 text-[11px] font-bold rounded-full px-2 py-0.5 border border-[#0b1020]", DIFF_CHIP[q.difficulty])}>
-                    {q.difficulty}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </section>
+        {/* every question on this page as a plain link, under an H2 per subtopic */}
+        {groups.map((g, gi) => {
+          const first = startIdx + items.indexOf(g.items[0]);
+          const continued = gi === 0 && page > 1 && questionsInPage(topic, page - 1).at(-1)?.section === g.items[0].section;
+          return (
+            <section key={`${g.key}-${first}`} className="mt-10" aria-labelledby={`sub-${first}`}>
+              <h2 id={`sub-${first}`} className="text-2xl font-extrabold">
+                {g.label}
+                {continued && <span className="ml-2 text-base font-bold text-slate-500">(continued)</span>}
+              </h2>
+              <ol className="mt-4 grid gap-2.5 md:grid-cols-2" start={first + 1}>
+                {g.items.map((q, i) => (
+                  <li key={q.id}>
+                    <Link
+                      href={questionPath(q)}
+                      className="h-full flex items-start gap-3 p-3.5 rounded-xl border-2 border-[#0b1020]/15 bg-white hover:border-[#0b1020] hover:bg-yellow-50 transition-colors"
+                    >
+                      <span className="font-code text-xs font-bold text-slate-400 mt-1 tabular-nums w-8 shrink-0">{first + i + 1}</span>
+                      <span className="flex-1 font-semibold leading-snug">{q.question}</span>
+                      <span className={cn("shrink-0 text-[11px] font-bold rounded-full px-2 py-0.5 border border-[#0b1020]", DIFF_CHIP[q.difficulty])}>
+                        {q.difficulty}
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          );
+        })}
 
         {totalPages > 1 && <PaginationNav topic={topic} page={page} pageNumbers={pageNumbers} className="mt-10" />}
       </main>

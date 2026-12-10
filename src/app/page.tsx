@@ -13,6 +13,7 @@ import { freeOffer, graph, ids, ogImage, webPage } from "@/lib/schema";
 import { Hero3D } from "@/components/landing/hero3d";
 import { ConceptTicker } from "@/components/landing/concept-ticker";
 import { CountUp, HeroCarousel, Reveal, RotatingWord, Squiggle, type HeroItem } from "@/components/landing/motion";
+import { DEFAULT_AUTHOR, authorPath } from "@/data/authors";
 import { DifficultyMeter, Steps, type LevelStat } from "@/components/landing/how-it-works";
 
 const INK = "#0b1020";
@@ -504,6 +505,8 @@ export default function LandingPage() {
                 <li><Link href="/playground" className="hover:text-white transition-colors">Playground</Link></li>
                 <li><Link href="/docbar" className="hover:text-white transition-colors">Docs</Link></li>
                 <li><Link href="/about" className="hover:text-white transition-colors">About</Link></li>
+                <li><Link href={authorPath(DEFAULT_AUTHOR)} className="hover:text-white transition-colors">Author</Link></li>
+                <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
               </ul>
             </nav>
 

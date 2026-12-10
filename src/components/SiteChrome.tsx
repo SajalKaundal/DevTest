@@ -2,6 +2,7 @@ import { MobileMenu } from "@/components/MobileMenu";
 import Link from "next/link";
 import { LogoMark } from "@/components/Logo";
 import { SITE } from "@/lib/site";
+import { DEFAULT_AUTHOR, authorPath } from "@/data/authors";
 import { BASE, TOPIC_IDS, TOPIC_INFO, topicPath } from "@/lib/question-pages";
 
 const INK = "#0b1020";
@@ -63,6 +64,8 @@ export function SiteFooter() {
             <li><Link href="/coding-round" className="hover:text-white">Coding round</Link></li>
             <li><Link href="/playground" className="hover:text-white">Playground</Link></li>
             <li><Link href="/about" className="hover:text-white">About</Link></li>
+            <li><Link href={authorPath(DEFAULT_AUTHOR)} className="hover:text-white">Author</Link></li>
+            <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
           </ul>
         </nav>
       </div>

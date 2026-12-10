@@ -22,6 +22,16 @@ export interface Question {
   followUps?: string[];
   /** One-line interview tip (content/extras). */
   tip?: string;
+  /** Subtopic: the answer's source file, e.g. "04-rendering-perf" (labels in src/data/subtopics.ts). */
+  section?: string;
+  /** Author slug (src/data/authors.ts). */
+  author?: string;
+  /** Reviewer slug (src/data/authors.ts), when someone has reviewed the answer. */
+  reviewedBy?: string;
+  /** Shown in the topic hub's "Start here" block (src/data/question-flags.ts). */
+  featured?: boolean;
+  /** Id of the question this one was merged into: its URL 308-redirects there (src/data/question-flags.ts). */
+  redirectTo?: string;
 }
 
 /** What the study app needs for lists, filters and progress; answers load per topic on demand. */

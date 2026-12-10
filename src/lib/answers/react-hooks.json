@@ -13,7 +13,8 @@
    "r69"
   ],
   "t": "Explain that state is a snapshot per render, then show the updater function; that one idea answers most useState follow-ups.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh2": {
   "q": "What is useEffect and what are its common use cases?",
@@ -29,7 +30,8 @@
    "r46"
   ],
   "t": "Say \"effects synchronise with external systems\" early. Interviewers listen for whether you know when not to use an effect.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh3": {
   "q": "What is useContext and how does it prevent prop drilling?",
@@ -45,7 +47,8 @@
    "rh4"
   ],
   "t": "Mention that context fixes prop drilling, not performance, and describe how you'd split a context to cut re-renders.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh4": {
   "q": "What is useReducer and when should you use it over useState?",
@@ -61,7 +64,8 @@
    "r120"
   ],
   "t": "Frame the choice by transitions: when updates follow named events (\"added\", \"removed\", \"reset\"), a reducer documents them in one place.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh5": {
   "q": "What is useCallback and how does it optimize performance?",
@@ -77,7 +81,8 @@
    "r69"
   ],
   "t": "Give the \"memo child + stable callback\" pair as the concrete case, and say you'd profile before adding it.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh6": {
   "q": "What is useMemo and when is it necessary?",
@@ -93,7 +98,8 @@
    "r79"
   ],
   "t": "Name both reasons to use it, an expensive calculation and a stable reference for a memoised child or effect, and mention the React Compiler now handles much of this automatically.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh7": {
   "q": "What is useRef and what are its two main use cases?",
@@ -109,7 +115,8 @@
    "rh8"
   ],
   "t": "Contrast refs with state in one sentence: both persist across renders, but only state changes cause a render.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh8": {
   "q": "What is useLayoutEffect and how does it differ from useEffect?",
@@ -125,7 +132,8 @@
    "r84"
   ],
   "t": "Use the tooltip example: measure the element, then position it before the first paint so it never jumps.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh9": {
   "q": "What is useImperativeHandle?",
@@ -141,7 +149,8 @@
    "r57"
   ],
   "t": "Stress that you'd reach for it rarely and show a focused example like an input that exposes only `focus()` and `clear()`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh10": {
   "q": "What is useDebugValue?",
@@ -157,7 +166,8 @@
    "rh11"
   ],
   "t": "Answer briefly and move on: it's a DevTools label for custom hooks, with an optional lazy formatter.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh11": {
   "q": "What is the new `use` API in React 19?",
@@ -173,7 +183,8 @@
    "rh3"
   ],
   "t": "Show the Server Component passes a promise and the Client Component unwraps it with `use` inside Suspense.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh12": {
   "q": "What is useActionState in React 19?",
@@ -189,7 +200,8 @@
    "r134"
   ],
   "t": "Walk through a form that returns `{ error }` from a Server Action and shows it, with `isPending` on the button.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh13": {
   "q": "What is useFormStatus in React 19?",
@@ -205,7 +217,8 @@
    "r134"
   ],
   "t": "Show a reusable `SubmitButton` component that reads `pending` and disables itself.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  },
  "rh14": {
   "q": "What is useOptimistic in React 19?",
@@ -221,6 +234,7 @@
    "rh13"
   ],
   "t": "Use a like button or chat message as the example, and say what the user sees if the request fails.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-hooks"
  }
 }

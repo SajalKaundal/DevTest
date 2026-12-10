@@ -1,4 +1,5 @@
 import { SITE, abs } from "@/lib/site";
+import { authorPath, type Author } from "@/data/authors";
 
 /**
  * schema.org builders. Every node gets a stable `@id` so pages can reference
@@ -14,6 +15,7 @@ export const ids = {
   logo: abs("/#logo"),
   page: (path: string) => `${abs(path)}#webpage`,
   breadcrumb: (path: string) => `${abs(path)}#breadcrumb`,
+  person: (slug: string) => `${abs(authorPath(slug))}#person`,
 };
 
 const ref = (id: string) => ({ "@id": id });
@@ -53,6 +55,20 @@ export function website(): Node {
     description: SITE.description,
     inLanguage: "en",
     publisher: ref(ids.organization),
+  };
+}
+
+/** A Person node for an author; `@id` resolves to their author page. Empty placeholder fields are left out. */
+export function person(a: Author): Node {
+  return {
+    "@type": "Person",
+    "@id": ids.person(a.slug),
+    name: a.name,
+    jobTitle: a.role,
+    url: abs(authorPath(a.slug)),
+    ...(a.bio ? { description: a.bio } : {}),
+    ...(a.avatar ? { image: abs(a.avatar) } : {}),
+    ...(a.sameAs.length ? { sameAs: a.sameAs.map((s) => s.url) } : {}),
   };
 }
 

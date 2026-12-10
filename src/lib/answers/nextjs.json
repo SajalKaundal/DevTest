@@ -12,7 +12,8 @@
    "n199"
   ],
   "t": "Answer in one line (\"React framework with routing, rendering strategies and a build pipeline\"), then name two features you've used.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n2": {
   "q": "What are the main features of Next.js?",
@@ -27,7 +28,8 @@
    "n121"
   ],
   "t": "Pick four features and tie each to a problem it solves rather than reading a long list.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n3": {
   "q": "What is the difference between CSR, SSR, SSG, and ISR?",
@@ -43,7 +45,8 @@
    "n157"
   ],
   "t": "Use one page type per strategy, such as a marketing page (SSG), a product page (ISR), a dashboard (SSR) and a chat widget (CSR).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n4": {
   "q": "What is the Pages Router in Next.js?",
@@ -58,7 +61,8 @@
    "n7"
   ],
   "t": "Contrast it with the App Router in two lines and say which one you'd choose for a new project and why.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n5": {
   "q": "What is the App Router introduced in Next.js 13?",
@@ -74,7 +78,8 @@
    "n43"
   ],
   "t": "Mention the core ideas: Server Components by default, nested layouts, streaming and Server Actions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n6": {
   "q": "How does file-based routing work in Next.js?",
@@ -89,7 +94,8 @@
    "n17"
   ],
   "t": "Sketch a small folder tree and the URLs it produces.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n7": {
   "q": "What is the _app.js file and what is it used for?",
@@ -104,7 +110,8 @@
    "n150"
   ],
   "t": "Say what you'd put there (global CSS, providers, persistent layout) and what the App Router uses instead.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n8": {
   "q": "What is the _document.js file and when should you use it?",
@@ -119,7 +126,8 @@
    "n128"
   ],
   "t": "Keep it short: `_document` customises the `<html>` and `<body>` shell, and the App Router does this in the root layout.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n9": {
   "q": "What is the public folder in Next.js used for?",
@@ -134,7 +142,8 @@
    "n11"
   ],
   "t": "Give examples of what belongs there: favicons, robots files, verification files and static downloads.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n10": {
   "q": "How do you create a 404 page in Next.js?",
@@ -149,7 +158,8 @@
    "n198"
   ],
   "t": "Mention both routers: `pages/404.js` and `app/not-found.js` with `notFound()`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n11": {
   "q": "What is the next.config.js file?",
@@ -164,7 +174,8 @@
    "n174"
   ],
   "t": "Name a few real options you've used, such as redirects, headers, images and output.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n12": {
   "q": "How do you set environment variables in Next.js?",
@@ -179,7 +190,8 @@
    "n92"
   ],
   "t": "Explain the load order of `.env`, `.env.local` and environment-specific files.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n13": {
   "q": "What is the NEXT_PUBLIC prefix used for in environment variables?",
@@ -194,7 +206,8 @@
    "n77"
   ],
   "t": "State the rule plainly: no prefix stays on the server, the prefix means public.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n14": {
   "q": "How does Next.js handle CSS imports?",
@@ -209,7 +222,8 @@
    "n146"
   ],
   "t": "Contrast global CSS, CSS Modules and Tailwind, and when you'd use each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n15": {
   "q": "What are CSS Modules in Next.js?",
@@ -224,7 +238,8 @@
    "n152"
   ],
   "t": "Explain that class names are hashed at build time to avoid collisions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n16": {
   "q": "How do you create dynamic routes in Next.js?",
@@ -239,7 +254,8 @@
    "n91"
   ],
   "t": "Show a `[slug]` page that loads data, handles missing records and prebuilds popular pages.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n17": {
   "q": "What are catch-all routes and how do you define them?",
@@ -254,7 +270,8 @@
    "n6"
   ],
   "t": "Use a docs site as the example: `/docs/a/b/c` gives `[\"a\", \"b\", \"c\"]`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n18": {
   "q": "What is the difference between [slug] and [...slug]?",
@@ -269,7 +286,8 @@
    "n91"
   ],
   "t": "Answer with one URL example for each pattern.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n19": {
   "q": "What is an optional catch-all route [[...slug]]?",
@@ -284,7 +302,8 @@
    "n16"
   ],
   "t": "Explain the difference from `[...slug]` with the base URL as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n20": {
   "q": "How do you use the useRouter hook?",
@@ -299,7 +318,8 @@
    "n182"
   ],
   "t": "Name the related App Router hooks: `usePathname`, `useSearchParams` and `useParams`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n21": {
   "q": "What is the difference between router.push and router.replace?",
@@ -314,7 +334,8 @@
    "n104"
   ],
   "t": "Give the login redirect as the classic `replace` example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n22": {
   "q": "How do you programmatically navigate in Next.js?",
@@ -329,7 +350,8 @@
    "n159"
   ],
   "t": "Cover both sides: `useRouter` in client code and `redirect()` on the server.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n23": {
   "q": "What is shallow routing?",
@@ -344,7 +366,8 @@
    "n141"
   ],
   "t": "Use filters in the URL as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n24": {
   "q": "How do you handle query parameters in Next.js?",
@@ -359,7 +382,8 @@
    "n16"
   ],
   "t": "Show both reading `searchParams` in a page and `useSearchParams` in a client component.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n25": {
   "q": "What is the Link component and how does it work?",
@@ -374,7 +398,8 @@
    "n141"
   ],
   "t": "Mention client-side navigation and prefetching as Link's two main benefits.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-fundamentals"
  },
  "n26": {
   "q": "How does prefetching work with the Link component?",
@@ -389,7 +414,8 @@
    "n49"
   ],
   "t": "Explain that links in the viewport prefetch, and dynamic routes prefetch up to the nearest loading boundary.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n27": {
   "q": "What are route groups in the App Router?",
@@ -404,7 +430,8 @@
    "n31"
   ],
   "t": "Give the example of separate layouts for marketing pages and the app area.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n28": {
   "q": "What are parallel routes in Next.js?",
@@ -419,7 +446,8 @@
    "n34"
   ],
   "t": "Use a dashboard with independent panels as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n29": {
   "q": "What are intercepting routes?",
@@ -434,7 +462,8 @@
    "n27"
   ],
   "t": "Use the photo-modal example: a modal on click, a full page on refresh.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n30": {
   "q": "How do you create nested layouts in the App Router?",
@@ -449,7 +478,8 @@
    "n48"
   ],
   "t": "Sketch a root layout, a dashboard layout and a page, and say what each owns.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n31": {
   "q": "What is the layout.js file in the App Router?",
@@ -464,7 +494,8 @@
    "n7"
   ],
   "t": "Mention layouts don't receive search params and stay mounted between pages.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n32": {
   "q": "What is the page.js file in the App Router?",
@@ -479,7 +510,8 @@
    "n63"
   ],
   "t": "Explain which props a page receives (params and search params).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n33": {
   "q": "What is the template.js file and how does it differ from layout.js?",
@@ -494,7 +526,8 @@
    "n35"
   ],
   "t": "Give a reason to use one, such as restarting an enter animation per page.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n34": {
   "q": "What is the loading.js file used for?",
@@ -509,7 +542,8 @@
    "n56"
   ],
   "t": "Explain it wraps the page in Suspense automatically.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n35": {
   "q": "What is the error.js file used for?",
@@ -524,7 +558,8 @@
    "n186"
   ],
   "t": "Mention the `reset` function that lets users retry.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n36": {
   "q": "What is getStaticProps and when do you use it?",
@@ -539,7 +574,8 @@
    "n193"
   ],
   "t": "Contrast with getServerSideProps, and mention `revalidate` for ISR.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n37": {
   "q": "What is getServerSideProps and when do you use it?",
@@ -554,7 +590,8 @@
    "n49"
   ],
   "t": "Say when you'd pick it (per-request data such as auth) and what replaces it in the App Router.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n38": {
   "q": "What is getStaticPaths and when is it required?",
@@ -569,7 +606,8 @@
    "n40"
   ],
   "t": "Mention generateStaticParams as the App Router replacement.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n39": {
   "q": "What is the difference between fallback: false, true, and blocking in getStaticPaths?",
@@ -584,7 +622,8 @@
    "n193"
   ],
   "t": "Recommend `blocking` when you want SEO-friendly pages without a loading state.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n40": {
   "q": "What is Incremental Static Regeneration (ISR)?",
@@ -599,7 +638,8 @@
    "n3"
   ],
   "t": "Explain stale-while-revalidate in plain words.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n41": {
   "q": "How do you set a revalidation time in ISR?",
@@ -614,7 +654,8 @@
    "n144"
   ],
   "t": "Mention both route-level and fetch-level revalidate settings.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n42": {
   "q": "What is on-demand revalidation?",
@@ -629,7 +670,8 @@
    "n59"
   ],
   "t": "Use a CMS webhook as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n43": {
   "q": "How do you fetch data in Server Components (App Router)?",
@@ -644,7 +686,8 @@
    "n48"
   ],
   "t": "Show an async Server Component that fetches and renders in a few lines.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n44": {
   "q": "What is the fetch API extension in Next.js?",
@@ -659,7 +702,8 @@
    "n142"
   ],
   "t": "Name the options Next.js adds: `cache`, `next.revalidate` and `next.tags`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n45": {
   "q": "How do you cache fetch requests in Next.js?",
@@ -674,7 +718,8 @@
    "n143"
   ],
   "t": "Explain how you'd choose between time-based and tag-based invalidation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n46": {
   "q": "What is cache: 'no-store' used for in fetch?",
@@ -689,7 +734,8 @@
    "n143"
   ],
   "t": "Give a real example where data must be fresh every request, such as a stock price.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n47": {
   "q": "What is next: { revalidate } in the fetch options?",
@@ -704,7 +750,8 @@
    "n142"
   ],
   "t": "State what the number means (seconds) and the edge values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n48": {
   "q": "How do you use React.cache in Next.js?",
@@ -719,7 +766,8 @@
    "n30"
   ],
   "t": "Use the example of a `getUser` called in layout and page that hits the database once.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n49": {
   "q": "What is the difference between static and dynamic rendering in the App Router?",
@@ -734,7 +782,8 @@
    "n157"
   ],
   "t": "List what triggers dynamic rendering.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n50": {
   "q": "What makes a route dynamic in the App Router?",
@@ -749,7 +798,8 @@
    "n157"
   ],
   "t": "Name the dynamic APIs: `cookies`, `headers`, `searchParams` and uncached data.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-routing-data"
  },
  "n51": {
   "q": "What is the unstable_noStore function?",
@@ -764,7 +814,8 @@
    "n143"
   ],
   "t": "Explain the purpose (opt out of static rendering) and mention the newer alternative.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n52": {
   "q": "How do you pass data from Server Components to Client Components?",
@@ -779,7 +830,8 @@
    "n76"
   ],
   "t": "Mention Server Actions as the way to pass callable behaviour.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n53": {
   "q": "Can Client Components fetch data directly?",
@@ -794,7 +846,8 @@
    "n56"
   ],
   "t": "Say when client fetching makes sense, such as live or user-driven data.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n54": {
   "q": "What is SWR and how is it used with Next.js?",
@@ -809,7 +862,8 @@
    "n161"
   ],
   "t": "Explain stale-while-revalidate and revalidation on focus.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n55": {
   "q": "What is React Query and how does it integrate with Next.js?",
@@ -824,7 +878,8 @@
    "n66"
   ],
   "t": "Mention it shines for mutations, caching and background refresh in client-heavy screens.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n56": {
   "q": "How do you handle loading states during data fetching?",
@@ -839,7 +894,8 @@
    "n53"
   ],
   "t": "Compare loading files, Suspense and client loading states.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n57": {
   "q": "What is Suspense and how does it work in Next.js?",
@@ -854,7 +910,8 @@
    "rh11"
   ],
   "t": "Explain that the server streams HTML for each boundary as it resolves.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n58": {
   "q": "How do you stream data with Suspense boundaries?",
@@ -869,7 +926,8 @@
    "n95"
   ],
   "t": "Sketch a page where the header is instant and a slow panel streams in.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n59": {
   "q": "What are Server Actions in Next.js?",
@@ -884,7 +942,8 @@
    "n60"
   ],
   "t": "Stress they are POST endpoints that Next.js wires up for you.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n60": {
   "q": "How do you use use server directive?",
@@ -899,7 +958,8 @@
    "n158"
   ],
   "t": "Contrast with \"use client\" in one sentence.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n61": {
   "q": "What are React Server Components (RSC)?",
@@ -914,7 +974,8 @@
    "n72"
   ],
   "t": "Name the benefit: less JavaScript sent to the browser and direct data access.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n62": {
   "q": "What is the difference between Server and Client Components?",
@@ -929,7 +990,8 @@
    "n70"
   ],
   "t": "Give a table-style comparison: data access, interactivity, bundle cost.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n63": {
   "q": "When should you use the 'use client' directive?",
@@ -944,7 +1006,8 @@
    "n64"
   ],
   "t": "Name triggers: state, effects, event handlers and browser APIs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n64": {
   "q": "Can Server Components use hooks?",
@@ -959,7 +1022,8 @@
    "rh11"
   ],
   "t": "Explain why: they render once on the server and never re-render in the browser.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n65": {
   "q": "Can Client Components be async?",
@@ -974,7 +1038,8 @@
    "n62"
   ],
   "t": "Contrast with async Server Components.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n66": {
   "q": "How do you use context in the App Router?",
@@ -989,7 +1054,8 @@
    "n63"
   ],
   "t": "Show the `Providers` client component pattern.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n67": {
   "q": "What is the component tree boundary between server and client?",
@@ -1004,7 +1070,8 @@
    "n63"
   ],
   "t": "Describe the boundary as the \"use client\" entry file and its imports.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n68": {
   "q": "How do you pass server data as props to Client Components?",
@@ -1019,7 +1086,8 @@
    "n76"
   ],
   "t": "Mention passing promises and unwrapping them with `use`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n69": {
   "q": "What are the limitations of Server Components?",
@@ -1034,7 +1102,8 @@
    "n73"
   ],
   "t": "List the limits with the fix for each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n70": {
   "q": "Can you import a Client Component inside a Server Component?",
@@ -1049,7 +1118,8 @@
    "n63"
   ],
   "t": "Say this is the normal direction and works everywhere.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n71": {
   "q": "Can you import a Server Component inside a Client Component?",
@@ -1064,7 +1134,8 @@
    "n76"
   ],
   "t": "Show the children pattern as the solution.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n72": {
   "q": "What is the \"children pattern\" for mixing server and client components?",
@@ -1079,7 +1150,8 @@
    "n67"
   ],
   "t": "Use a modal or provider wrapping server content as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n73": {
   "q": "What are third-party libraries' compatibility issues with RSC?",
@@ -1094,7 +1166,8 @@
    "n133"
   ],
   "t": "Describe the wrapper pattern for third-party components.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n74": {
   "q": "How do you handle browser-only APIs in Server Components?",
@@ -1109,7 +1182,8 @@
    "n80"
   ],
   "t": "Mention `next/dynamic` with SSR off for browser-only widgets.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n75": {
   "q": "What is the difference between use server and use client?",
@@ -1124,7 +1198,8 @@
    "n62"
   ],
   "t": "Give one example for each directive.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n76": {
   "q": "How do you share state between Server and Client Components?",
@@ -1139,7 +1214,8 @@
    "n144"
   ],
   "t": "Describe the loop: server renders, client mutates with an action, server revalidates.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n77": {
   "q": "What is serialization and why does it matter when passing props?",
@@ -1154,7 +1230,8 @@
    "n59"
   ],
   "t": "Name what can and can't be serialised.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n78": {
   "q": "What is a Shared Component?",
@@ -1169,7 +1246,8 @@
    "n70"
   ],
   "t": "Give an example, such as a presentational button.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n79": {
   "q": "How does React handle hydration in Next.js?",
@@ -1184,7 +1262,8 @@
    "n74"
   ],
   "t": "Explain that hydration attaches event handlers to existing HTML.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n80": {
   "q": "What are hydration errors and how do you fix them?",
@@ -1199,7 +1278,8 @@
    "n133"
   ],
   "t": "List common causes and the fix for each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-server-client"
  },
  "n81": {
   "q": "How do you create an API route in Next.js (Pages Router)?",
@@ -1214,7 +1294,8 @@
    "n92"
   ],
   "t": "Mention the file lives in `pages/api`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n82": {
   "q": "What HTTP methods are supported in API routes?",
@@ -1229,7 +1310,8 @@
    "n100"
   ],
   "t": "Name the methods and how you'd restrict them.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n83": {
   "q": "How do you handle different HTTP methods in a single API route?",
@@ -1244,7 +1326,8 @@
    "n81"
   ],
   "t": "Contrast a switch on `req.method` with App Router exported functions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n84": {
   "q": "How do you create API routes in the App Router (Route Handlers)?",
@@ -1259,7 +1342,8 @@
    "n90"
   ],
   "t": "Show exporting `GET` and `POST` functions from a route file.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n85": {
   "q": "What is the route.js file in the App Router?",
@@ -1274,7 +1358,8 @@
    "n100"
   ],
   "t": "Explain it uses Web Request and Response objects.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n86": {
   "q": "How do you read request body in Route Handlers?",
@@ -1289,7 +1374,8 @@
    "n100"
   ],
   "t": "Mention `request.json()` and `request.formData()`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n87": {
   "q": "How do you return JSON from a Route Handler?",
@@ -1304,7 +1390,8 @@
    "n84"
   ],
   "t": "Show `Response.json(data, { status })`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n88": {
   "q": "How do you handle cookies in Route Handlers?",
@@ -1319,7 +1406,8 @@
    "n89"
   ],
   "t": "Name the cookie options you set for sessions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n89": {
   "q": "How do you handle headers in Route Handlers?",
@@ -1334,7 +1422,8 @@
    "n90"
   ],
   "t": "Show reading and setting headers in one handler.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n90": {
   "q": "What is the NextRequest and NextResponse API?",
@@ -1349,7 +1438,8 @@
    "n105"
   ],
   "t": "Name what each class adds on top of the Web standard.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n91": {
   "q": "How do you create dynamic API routes?",
@@ -1364,7 +1454,8 @@
    "n100"
   ],
   "t": "Show a `[id]/route` handler returning 404 when missing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n92": {
   "q": "How do you protect API routes with authentication?",
@@ -1379,7 +1470,8 @@
    "n99"
   ],
   "t": "Explain checking the session and returning 401 or 403.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n93": {
   "q": "What is CORS and how do you configure it in Next.js?",
@@ -1394,7 +1486,8 @@
    "n101"
   ],
   "t": "Explain when CORS applies and that it's enforced by browsers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n94": {
   "q": "How do you handle file uploads in Next.js?",
@@ -1409,7 +1502,8 @@
    "n84"
   ],
   "t": "Recommend direct-to-storage uploads for large files.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n95": {
   "q": "How do you stream responses from API routes?",
@@ -1424,7 +1518,8 @@
    "n84"
   ],
   "t": "Mention ReadableStream and AI responses as common uses.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n96": {
   "q": "What are Edge API Routes?",
@@ -1439,7 +1534,8 @@
    "n84"
   ],
   "t": "Name a good use: fast, light logic close to users.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n97": {
   "q": "What is the difference between Node.js and Edge runtime?",
@@ -1454,7 +1550,8 @@
    "n110"
   ],
   "t": "Compare start time, API support and limits.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n98": {
   "q": "How do you add middleware to API routes?",
@@ -1469,7 +1566,8 @@
    "n99"
   ],
   "t": "Mention a wrapper function pattern for per-route logic.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n99": {
   "q": "How do you rate-limit API routes in Next.js?",
@@ -1484,7 +1582,8 @@
    "ai44"
   ],
   "t": "Explain token bucket or sliding window and where state lives.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n100": {
   "q": "How do you handle errors in API routes?",
@@ -1499,7 +1598,8 @@
    "n99"
   ],
   "t": "Describe consistent error responses with status codes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n101": {
   "q": "What is middleware in Next.js?",
@@ -1514,7 +1614,8 @@
    "n110"
   ],
   "t": "Name good uses: redirects, rewrites, headers and simple auth checks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n102": {
   "q": "Where do you define middleware in Next.js?",
@@ -1529,7 +1630,8 @@
    "n109"
   ],
   "t": "Mention one file per project with a matcher.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n103": {
   "q": "What is the matcher config in middleware?",
@@ -1544,7 +1646,8 @@
    "n108"
   ],
   "t": "Show a matcher that skips static files.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n104": {
   "q": "How do you redirect users in middleware?",
@@ -1559,7 +1662,8 @@
    "n21"
   ],
   "t": "Contrast redirects that change the URL with rewrites that don't.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n105": {
   "q": "How do you rewrite URLs in middleware?",
@@ -1574,7 +1678,8 @@
    "n101"
   ],
   "t": "Give an A/B test or multi-tenant example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n106": {
   "q": "How do you access cookies in middleware?",
@@ -1589,7 +1694,8 @@
    "n113"
   ],
   "t": "Show reading a session cookie and redirecting when missing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n107": {
   "q": "How do you protect routes using middleware?",
@@ -1604,7 +1710,8 @@
    "n92"
   ],
   "t": "Explain middleware as a fast first check, not the only guard.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n108": {
   "q": "What is the execution order of middleware?",
@@ -1619,7 +1726,8 @@
    "n103"
   ],
   "t": "List the order: config headers and redirects, middleware, rewrites, then routes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n109": {
   "q": "What runtime does middleware run on?",
@@ -1634,7 +1742,8 @@
    "n101"
   ],
   "t": "Mention the runtime limits that affect library choice.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n110": {
   "q": "What are the limitations of Next.js middleware?",
@@ -1649,7 +1758,8 @@
    "n97"
   ],
   "t": "List limits and how you'd work around each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-api-routes"
  },
  "n111": {
   "q": "How do you implement authentication in Next.js?",
@@ -1664,7 +1774,8 @@
    "n120"
   ],
   "t": "Describe the full flow: sign-in, session cookie, server checks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n112": {
   "q": "What is NextAuth.js (Auth.js)?",
@@ -1679,7 +1790,8 @@
    "n113"
   ],
   "t": "Name what it handles: providers, sessions, callbacks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n113": {
   "q": "How do you set up session management in Next.js?",
@@ -1694,7 +1806,8 @@
    "n119"
   ],
   "t": "Compare database sessions and JWT sessions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n114": {
   "q": "How do you protect pages using getServerSideProps?",
@@ -1709,7 +1822,8 @@
    "n115"
   ],
   "t": "Show returning a redirect object when there is no session.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n115": {
   "q": "How do you protect routes using middleware?",
@@ -1724,7 +1838,8 @@
    "n120"
   ],
   "t": "Pair middleware with server-side checks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n116": {
   "q": "How do you implement JWT-based auth in Next.js?",
@@ -1739,7 +1854,8 @@
    "n92"
   ],
   "t": "Discuss short-lived tokens with refresh tokens.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n117": {
   "q": "How do you handle OAuth providers with NextAuth?",
@@ -1754,7 +1870,8 @@
    "n113"
   ],
   "t": "Walk through the OAuth redirect flow.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n118": {
   "q": "What is the useSession hook in NextAuth?",
@@ -1769,7 +1886,8 @@
    "n66"
   ],
   "t": "Mention the session provider it needs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n119": {
   "q": "How do you access the session in Server Components?",
@@ -1784,7 +1902,8 @@
    "n48"
   ],
   "t": "Show calling the auth helper in an async Server Component.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n120": {
   "q": "How do you implement role-based access control (RBAC) in Next.js?",
@@ -1799,7 +1918,8 @@
    "n59"
   ],
   "t": "Describe a central permission check reused by pages, actions and handlers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n121": {
   "q": "What is the Next.js Image component?",
@@ -1814,7 +1934,8 @@
    "n123"
   ],
   "t": "Name what it does: resizing, modern formats, lazy loading.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n122": {
   "q": "What are the benefits of using next/image?",
@@ -1829,7 +1950,8 @@
    "n123"
   ],
   "t": "Tie benefits to Core Web Vitals.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n123": {
   "q": "What is lazy loading and how does Next.js handle it?",
@@ -1844,7 +1966,8 @@
    "n138"
   ],
   "t": "Explain how lazy loading improves initial load.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n124": {
   "q": "What is the priority prop in next/image?",
@@ -1859,7 +1982,8 @@
    "n122"
   ],
   "t": "Connect it to Largest Contentful Paint.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n125": {
   "q": "How do you configure remote image domains in Next.js?",
@@ -1874,7 +1998,8 @@
    "n9"
   ],
   "t": "Show a `remotePatterns` entry.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n126": {
   "q": "What is next/font and how does it optimize fonts?",
@@ -1889,7 +2014,8 @@
    "n151"
   ],
   "t": "Explain self-hosting and no layout shift.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n127": {
   "q": "What is automatic font optimization in Next.js?",
@@ -1904,7 +2030,8 @@
    "n150"
   ],
   "t": "Mention font-display and size-adjust.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n128": {
   "q": "What is next/script and what are its loading strategies?",
@@ -1919,7 +2046,8 @@
    "n129"
   ],
   "t": "Name the strategies with an example each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n129": {
   "q": "What is code splitting in Next.js?",
@@ -1934,7 +2062,8 @@
    "n134"
   ],
   "t": "Explain automatic per-route splitting.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n130": {
   "q": "How does Next.js handle dynamic imports?",
@@ -1949,7 +2078,8 @@
    "n131"
   ],
   "t": "Give an example: a heavy chart below the fold.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n131": {
   "q": "What is React.lazy and how does it work with Next.js?",
@@ -1964,7 +2094,8 @@
    "n129"
   ],
   "t": "Compare React.lazy and next/dynamic.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n132": {
   "q": "What is the purpose of the next/dynamic function?",
@@ -1979,7 +2110,8 @@
    "n129"
   ],
   "t": "Mention the loading option.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n133": {
   "q": "How do you disable SSR for a component using next/dynamic?",
@@ -1994,7 +2126,8 @@
    "n130"
   ],
   "t": "Give a browser-only library as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n134": {
   "q": "What is tree shaking and does Next.js support it?",
@@ -2009,7 +2142,8 @@
    "n189"
   ],
   "t": "Mention ES modules are needed for tree shaking.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n135": {
   "q": "What is bundle analysis in Next.js and how do you do it?",
@@ -2024,7 +2158,8 @@
    "n138"
   ],
   "t": "Name the bundle analyzer and what you'd look for.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n136": {
   "q": "How does Next.js optimize third-party scripts?",
@@ -2039,7 +2174,8 @@
    "n123"
   ],
   "t": "Mention Partytown-style worker offloading as an option.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n137": {
   "q": "What is the Turbopack bundler in Next.js?",
@@ -2054,7 +2190,8 @@
    "n11"
   ],
   "t": "Explain the speed benefit in development.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n138": {
   "q": "What are the performance metrics Next.js focuses on (Core Web Vitals)?",
@@ -2069,7 +2206,8 @@
    "n135"
   ],
   "t": "Name LCP, INP and CLS with one fix each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-auth-optimization"
  },
  "n139": {
   "q": "How do you implement caching strategies in Next.js?",
@@ -2084,7 +2222,8 @@
    "n144"
   ],
   "t": "Walk through the cache layers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n140": {
   "q": "What is the full route cache in the App Router?",
@@ -2099,7 +2238,8 @@
    "n49"
   ],
   "t": "Explain when it's invalidated.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n141": {
   "q": "What is the router cache in the App Router?",
@@ -2114,7 +2254,8 @@
    "n26"
   ],
   "t": "Explain it lives in the browser.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n142": {
   "q": "What is the data cache in the App Router?",
@@ -2129,7 +2270,8 @@
    "n45"
   ],
   "t": "Explain persistence across requests and deployments.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n143": {
   "q": "How do you opt out of caching in the App Router?",
@@ -2144,7 +2286,8 @@
    "n142"
   ],
   "t": "Name route-level and fetch-level options.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n144": {
   "q": "What is revalidatePath and revalidateTag?",
@@ -2159,7 +2302,8 @@
    "n142"
   ],
   "t": "Contrast path and tag invalidation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n145": {
   "q": "How do you use cache tags in Next.js?",
@@ -2174,7 +2318,8 @@
    "n142"
   ],
   "t": "Show tagging a fetch and revalidating it in an action.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n146": {
   "q": "How do you use Tailwind CSS in Next.js?",
@@ -2189,7 +2334,8 @@
    "n154"
   ],
   "t": "Mention why it suits Server Components.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n147": {
   "q": "How do you use styled-components in Next.js?",
@@ -2204,7 +2350,8 @@
    "n63"
   ],
   "t": "Explain the style registry for server rendering.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n148": {
   "q": "What are the challenges of CSS-in-JS in the App Router?",
@@ -2219,7 +2366,8 @@
    "n63"
   ],
   "t": "Recommend zero-runtime options.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n149": {
   "q": "How do you use Sass in Next.js?",
@@ -2234,7 +2382,8 @@
    "n154"
   ],
   "t": "Mention module support with Sass.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n150": {
   "q": "What is the globals.css file?",
@@ -2249,7 +2398,8 @@
    "n146"
   ],
   "t": "Say what belongs there: resets, variables, base styles.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n151": {
   "q": "How do you use CSS variables in Next.js?",
@@ -2264,7 +2414,8 @@
    "n126"
   ],
   "t": "Show theme switching through variables.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n152": {
   "q": "What is the recommended styling approach for Server Components?",
@@ -2279,7 +2430,8 @@
    "n150"
   ],
   "t": "Recommend CSS Modules or Tailwind.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n153": {
   "q": "How do you handle dark mode in Next.js?",
@@ -2294,7 +2446,8 @@
    "n66"
   ],
   "t": "Explain system preference plus user override.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n154": {
   "q": "How do you use PostCSS in Next.js?",
@@ -2309,7 +2462,8 @@
    "n14"
   ],
   "t": "Mention Tailwind uses PostCSS.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n155": {
   "q": "What is the order of CSS precedence in Next.js?",
@@ -2324,7 +2478,8 @@
    "n146"
   ],
   "t": "Explain specificity versus import order.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n156": {
   "q": "What is the React Server Component payload (RSC payload)?",
@@ -2339,7 +2494,8 @@
    "n141"
   ],
   "t": "Explain its role during navigation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n157": {
   "q": "How does Next.js handle partial prerendering (PPR)?",
@@ -2354,7 +2510,8 @@
    "n140"
   ],
   "t": "Describe a static shell with dynamic holes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n158": {
   "q": "What are Server Actions and how do they differ from API routes?",
@@ -2369,7 +2526,8 @@
    "n161"
   ],
   "t": "Contrast who calls each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n159": {
   "q": "How do you handle form submissions with Server Actions?",
@@ -2384,7 +2542,8 @@
    "n161"
   ],
   "t": "Mention progressive enhancement.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n160": {
   "q": "What is useFormState and useFormStatus?",
@@ -2399,7 +2558,8 @@
    "n59"
   ],
   "t": "Show both hooks in one form.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n161": {
   "q": "How do you handle optimistic updates with Server Actions?",
@@ -2414,7 +2574,8 @@
    "n54"
   ],
   "t": "Use a like button as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n162": {
   "q": "What is the after function in Next.js?",
@@ -2429,7 +2590,8 @@
    "n45"
   ],
   "t": "Give logging as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n163": {
   "q": "What is the forbidden and unauthorized function in Next.js 15?",
@@ -2444,7 +2606,8 @@
    "n111"
   ],
   "t": "Explain the matching special files.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n164": {
   "q": "How does Next.js handle redirects in next.config.js?",
@@ -2459,7 +2622,8 @@
    "n190"
   ],
   "t": "Mention 308 versus 307.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n165": {
   "q": "How does Next.js handle rewrites?",
@@ -2474,7 +2638,8 @@
    "n166"
   ],
   "t": "Give an example of hiding an external API path.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n166": {
   "q": "What are headers in next.config.js?",
@@ -2489,7 +2654,8 @@
    "n11"
   ],
   "t": "Name a few security headers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n167": {
   "q": "How do you configure internationalization (i18n) in Next.js?",
@@ -2504,7 +2670,8 @@
    "n16"
   ],
   "t": "Mention hreflang for SEO.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n168": {
   "q": "What is the next/headers module?",
@@ -2519,7 +2686,8 @@
    "n88"
   ],
   "t": "Mention reading it makes a route dynamic.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n169": {
   "q": "How do you read cookies on the server in the App Router?",
@@ -2534,7 +2702,8 @@
    "n113"
   ],
   "t": "Show reading and setting in the right places.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n170": {
   "q": "What is the draftMode API in Next.js?",
@@ -2549,7 +2718,8 @@
    "n144"
   ],
   "t": "Explain the CMS preview flow.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-caching-styling"
  },
  "n171": {
   "q": "What is Preview Mode in the Pages Router?",
@@ -2564,7 +2734,8 @@
    "n42"
   ],
   "t": "Explain how it bypasses static generation.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n172": {
   "q": "How do you implement a monorepo with Next.js?",
@@ -2579,7 +2750,8 @@
    "n11"
   ],
   "t": "Mention a workspace tool like Turborepo.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n173": {
   "q": "How do you configure path aliases in Next.js?",
@@ -2594,7 +2766,8 @@
    "n180"
   ],
   "t": "Show a tsconfig paths example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n174": {
   "q": "What is the output option in next.config.js (standalone, export)?",
@@ -2609,7 +2782,8 @@
    "n11"
   ],
   "t": "Contrast standalone and export.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n175": {
   "q": "How does next export work and what are its limitations?",
@@ -2624,7 +2798,8 @@
    "n59"
   ],
   "t": "List what doesn't work.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n176": {
   "q": "What is the difference between next build and next dev?",
@@ -2639,7 +2814,8 @@
    "n174"
   ],
   "t": "Explain why to test production builds.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n177": {
   "q": "How do you deploy Next.js on Vercel vs self-hosted?",
@@ -2654,7 +2830,8 @@
    "n189"
   ],
   "t": "Compare managed features against control.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n178": {
   "q": "How do you configure custom server in Next.js?",
@@ -2669,7 +2846,8 @@
    "n97"
   ],
   "t": "Give a valid use case.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n179": {
   "q": "What is edge rendering and when should you use it?",
@@ -2684,7 +2862,8 @@
    "n3"
   ],
   "t": "Explain when edge helps.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n180": {
   "q": "How do you test Next.js applications?",
@@ -2699,7 +2878,8 @@
    "n185"
   ],
   "t": "Describe a testing pyramid.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n181": {
   "q": "What is the recommended testing setup for Next.js (Jest + Testing Library)?",
@@ -2714,7 +2894,8 @@
    "n173"
   ],
   "t": "Mention Vitest as an option too.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n182": {
   "q": "How do you mock useRouter in tests?",
@@ -2729,7 +2910,8 @@
    "n183"
   ],
   "t": "Show a simple mock.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n183": {
   "q": "How do you write end-to-end tests with Playwright or Cypress for Next.js?",
@@ -2744,7 +2926,8 @@
    "n185"
   ],
   "t": "Mention running in CI.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n184": {
   "q": "How do you test Server Components?",
@@ -2759,7 +2942,8 @@
    "n61"
   ],
   "t": "Explain the current tooling limits.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n185": {
   "q": "How do you test API routes in Next.js?",
@@ -2774,7 +2958,8 @@
    "n181"
   ],
   "t": "Show calling the handler with a Request.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n186": {
   "q": "How do you debug a Next.js application?",
@@ -2789,7 +2974,8 @@
    "n35"
   ],
   "t": "Mention Node inspector.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n187": {
   "q": "What is the Next.js error overlay?",
@@ -2804,7 +2990,8 @@
    "n188"
   ],
   "t": "Explain what it reports.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n188": {
   "q": "How do you use React DevTools with Next.js?",
@@ -2819,7 +3006,8 @@
    "n61"
   ],
   "t": "Mention the profiler.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n189": {
   "q": "How do you analyze and fix slow build times in Next.js?",
@@ -2834,7 +3022,8 @@
    "n172"
   ],
   "t": "Describe measuring before changing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n190": {
   "q": "How do you implement SEO in Next.js?",
@@ -2849,7 +3038,8 @@
    "n195"
   ],
   "t": "List metadata, sitemap, canonical and structured data.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n191": {
   "q": "What is the Metadata API in the App Router?",
@@ -2864,7 +3054,8 @@
    "n195"
   ],
   "t": "Show static and dynamic metadata.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n192": {
   "q": "How do you generate dynamic metadata (Open Graph, Twitter cards)?",
@@ -2879,7 +3070,8 @@
    "n121"
   ],
   "t": "Mention opengraph-image files.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n193": {
   "q": "What is generateStaticParams and how does it replace getStaticPaths?",
@@ -2894,7 +3086,8 @@
    "n194"
   ],
   "t": "Explain dynamicParams.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n194": {
   "q": "How do you implement a sitemap in Next.js?",
@@ -2909,7 +3102,8 @@
    "n193"
   ],
   "t": "Mention real lastmod dates.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n195": {
   "q": "How do you implement a robots.txt in Next.js?",
@@ -2924,7 +3118,8 @@
    "n191"
   ],
   "t": "Remember robots blocks crawling, not indexing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n196": {
   "q": "What are the key differences between Next.js 13, 14, and 15?",
@@ -2939,7 +3134,8 @@
    "n198"
   ],
   "t": "Name one headline change per version.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n197": {
   "q": "How do you migrate from the Pages Router to the App Router?",
@@ -2954,7 +3150,8 @@
    "n36"
   ],
   "t": "Explain both routers can coexist.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n198": {
   "q": "What are common pitfalls when using the App Router?",
@@ -2969,7 +3166,8 @@
    "n80"
   ],
   "t": "List three pitfalls and fixes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  },
  "n199": {
   "q": "How does Next.js compare to Remix, Nuxt, or Astro?",
@@ -2984,6 +3182,7 @@
    "n157"
   ],
   "t": "Compare by rendering model and use case.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-deploy-testing-seo"
  }
 }

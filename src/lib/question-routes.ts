@@ -1,4 +1,4 @@
-import { TOPICS, type Topic } from "@/lib/topics";
+import { TOPICS, type Topic } from "./topics"; // relative: also loaded by next.config.ts
 
 /**
  * Interview-question URLs and topic labels with no question data, safe to import from client

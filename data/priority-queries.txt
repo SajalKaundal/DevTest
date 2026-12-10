@@ -1,0 +1,9 @@
+# Search queries that matter most to DevQnA, one per line (read by scripts/content-audit.ts).
+# A question is "high" priority when every word of a query appears in its title.
+# Lines starting with # are ignored.
+#
+# TODO(content): replace these comments with real queries, ideally from Search Console
+# (Performance report -> Queries), for example:
+#   useeffect cleanup
+#   closures javascript
+#   server components

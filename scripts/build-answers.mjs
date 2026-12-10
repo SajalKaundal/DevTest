@@ -190,6 +190,7 @@ for (const topic of readdirSync(SRC, { withFileTypes: true }).filter((d) => d.is
         ...(m ? { m } : {}),
         ...(ex ?? {}),
         u: u || date,
+        s: file.replace(/\.md$/, ""), // subtopic: the source file, e.g. "04-rendering-perf"
       };
     };
     for (const [i, line] of lines.entries()) {

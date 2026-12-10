@@ -5,7 +5,8 @@ import { LogoMark } from "@/components/Logo";
 import { JsonLd } from "@/components/JsonLd";
 import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { SITE, SITE_HOST, socialMeta } from "@/lib/site";
-import { breadcrumb, graph, ids, webPage } from "@/lib/schema";
+import { breadcrumb, graph, ids, person, webPage } from "@/lib/schema";
+import { AUTHORS, DEFAULT_AUTHOR, authorPath } from "@/data/authors";
 import { ALL_QUESTIONS, TOPICS } from "@/lib/questions";
 import { PAGE_INTROS } from "@/lib/page-intros";
 import { CODING_ROUND_QUESTIONS } from "@/lib/coding-round-questions";
@@ -63,9 +64,13 @@ export default function AboutPage() {
     ["Private by default", "No account and no tracking of your answers. Progress, bookmarks and notes stay in your own browser."],
   ];
 
+  const author = AUTHORS.find((a) => a.slug === DEFAULT_AUTHOR)!;
+  const initials = author.name.split(/\s+/).map((w) => w[0]).join("").slice(0, 2);
+
   const schema = graph(
     webPage({ path: PATH, name: seoTitle, description, type: "AboutPage", mainEntity: ids.organization }),
-    breadcrumb(PATH, [{ name: title, path: PATH }])
+    breadcrumb(PATH, [{ name: title, path: PATH }]),
+    person(author)
   );
 
   return (
@@ -165,6 +170,42 @@ export default function AboutPage() {
           </ul>
         </section>
 
+        {/* who runs it */}
+        <section className="max-w-6xl mx-auto px-4 sm:px-5 pb-12 md:pb-16" aria-labelledby="who">
+          <h2 id="who" className="text-3xl sm:text-4xl font-extrabold tracking-tight">Who runs {SITE.name}</h2>
+          <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-5 rounded-2xl border-2 border-[#0b1020] bg-white p-5 sm:p-6" style={shadow(4)}>
+            {author.avatar ? (
+              <img src={author.avatar} alt={author.name} width={80} height={80} className="w-20 h-20 rounded-2xl border-2 border-[#0b1020] object-cover" />
+            ) : (
+              <span aria-hidden className="w-20 h-20 shrink-0 rounded-2xl border-2 border-[#0b1020] bg-yellow-300 flex items-center justify-center text-2xl font-black">
+                {initials}
+              </span>
+            )}
+            <div className="flex-1">
+              <p className="text-xl font-extrabold">
+                <Link href={authorPath(author.slug)} className="hover:text-[#2b4bff]">{author.name}</Link>
+              </p>
+              <p className="text-slate-600">{author.role}</p>
+              <p className="mt-2 text-slate-700 leading-relaxed">
+                {author.name} writes every answer on {SITE.name}.{author.bio ? ` ${author.bio}` : ""}
+              </p>
+              <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-bold">
+                <Link href={authorPath(author.slug)} className="text-[#2b4bff] underline underline-offset-2">Author page</Link>
+                {author.sameAs.map((s) => (
+                  <a key={s.url} href={s.url} rel="me noopener" target="_blank" className="text-[#2b4bff] underline underline-offset-2">{s.label}</a>
+                ))}
+                <Link href="/contact" className="text-[#2b4bff] underline underline-offset-2">Contact</Link>
+              </p>
+            </div>
+          </div>
+          {PAGE_INTROS.aboutProcess && (
+            <>
+              <h3 className="mt-10 text-2xl font-extrabold">How answers are written and checked</h3>
+              <p className="mt-3 max-w-3xl text-lg text-slate-700 leading-relaxed">{PAGE_INTROS.aboutProcess}</p>
+            </>
+          )}
+        </section>
+
         {/* privacy */}
         <section className="bg-[#0b1020] text-white">
           <div className="max-w-6xl mx-auto px-4 sm:px-5 py-12 md:py-16 grid grid-cols-[minmax(0,1fr)] md:grid-cols-[1fr_1.3fr] gap-8 items-start">
@@ -208,6 +249,8 @@ export default function AboutPage() {
             <Link href="/questions-answers" className="hover:text-white">Questions</Link>
             <Link href="/coding-round" className="hover:text-white">Coding round</Link>
             <Link href="/playground" className="hover:text-white">Playground</Link>
+            <Link href={authorPath(author.slug)} className="hover:text-white">Author</Link>
+            <Link href="/contact" className="hover:text-white">Contact</Link>
             <Link href="/privacy" className="hover:text-white">Privacy</Link>
             <Link href="/terms" className="hover:text-white">Terms</Link>
           </div>

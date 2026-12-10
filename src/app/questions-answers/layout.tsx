@@ -7,6 +7,7 @@ import { ALL_QUESTIONS, TOPICS } from "@/lib/questions";
 import { topicPath } from "@/lib/question-routes";
 import { PAGE_INTROS } from "@/lib/page-intros";
 import { AppPageIntro } from "@/components/PageIntro";
+import { TOPIC_IDS, TOPIC_INFO, featuredIn, questionPath } from "@/lib/question-pages";
 
 const title = "Questions & Answers";
 const seoTitle = "Frontend Interview Questions & Answers";
@@ -23,6 +24,19 @@ export const metadata: Metadata = {
 };
 
 const PATH = "/questions-answers";
+
+/** "Start here" across topics: each topic's featured picks taken in turn, 10 in all. */
+const START_HERE = (() => {
+  const lists = TOPIC_IDS.map((t) => featuredIn(t));
+  const out: { href: string; label: string; topic: string }[] = [];
+  for (let round = 0; out.length < 10 && lists.some((l) => l[round]); round++) {
+    for (const l of lists) {
+      const q = l[round];
+      if (q && out.length < 10) out.push({ href: questionPath(q), label: q.question, topic: TOPIC_INFO[q.topic].label });
+    }
+  }
+  return out;
+})();
 const resourceId = `${abs(PATH)}#questions`;
 
 const schema = graph(
@@ -62,7 +76,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <JsonLd data={schema} />
       <script dangerouslySetInnerHTML={{ __html: QA_THEME_SCRIPT }} />
       {children}
-      <AppPageIntro heading="Browse questions by topic" intro={PAGE_INTROS.questionsAnswers} topicLinks />
+      <AppPageIntro heading="Browse questions by topic" intro={PAGE_INTROS.questionsAnswers} startHere={START_HERE} topicLinks />
     </>
   );
 }

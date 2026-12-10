@@ -1,3 +1,5 @@
+import { mergeRedirects } from "./question-urls"; // relative: this file is loaded by next.config.ts
+
 export type StaticRedirect = {
   source: string;
   destination: string;
@@ -5,13 +7,14 @@ export type StaticRedirect = {
 };
 
 /**
- * Permanent redirects shared between next.config.ts and the sitemap canonical/status filter.
+ * Permanent redirects shared between next.config.ts and the sitemap canonical/status filter: the fixed
+ * rules below plus one 308 per merged question (redirectTo), generated from the question data.
  */
-export const STATIC_REDIRECTS: StaticRedirect[] = [
+const FIXED_REDIRECTS: StaticRedirect[] = [
   { source: "/dashboard", destination: "/questions-answers", permanent: true },
   { source: "/dashboard/:path*", destination: "/questions-answers/:path*", permanent: true },
   // Historical 404 discovered from a code example's relative import in a React answer.
-  // (/interview-questions/react/products-page had no related page, so it is left to 404.)
+  // (/interview-questions/react/products-page had no related page: src/middleware.ts returns 410.)
   {
     source: "/interview-questions/react/revenue-chart",
     destination: "/interview-questions/react/mini-dashboard-app",
@@ -24,6 +27,8 @@ export const STATIC_REDIRECTS: StaticRedirect[] = [
     permanent: true,
   },
 ];
+
+export const STATIC_REDIRECTS: StaticRedirect[] = [...FIXED_REDIRECTS, ...mergeRedirects()];
 
 /**
  * Checks whether a relative path (e.g. "/dashboard" or "/interview-questions/react/page/1")

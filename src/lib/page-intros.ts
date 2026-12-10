@@ -1,12 +1,13 @@
 import type { Topic } from "@/lib/topics";
 
 /**
- * Short, server-rendered intro paragraphs for hub and app pages (2-4 sentences of plain text each).
- * An empty string renders nothing. Keep each intro unique to its page: who it is for, what it covers
- * and how to use it, without repeating the meta description word for word. Avoid exact question
- * counts here; the pages already show live counts that update on their own.
+ * Server-rendered intros for the topic hubs and app pages. Separate paragraphs with a blank line
+ * ("\n\n"). An empty string renders nothing. Keep each intro unique to its page and avoid exact
+ * question counts (the pages show live counts).
  *
- * DRAFT copy, written from what each page already contains: review and edit freely.
+ * TODO(content): replace each topic intro and `questionsAnswers` with your own 150-300 words covering
+ * what the topic includes and how to prepare for it. The current short texts are interim drafts written
+ * by Claude from the page structure; they are live until you replace them.
  */
 export const TOPIC_INTROS: Record<Topic, string> = {
   nextjs:
@@ -31,4 +32,9 @@ export const PAGE_INTROS = {
   playground:
     "Write and run code without installing anything. Switch between JavaScript, TypeScript and HTML/CSS, see console output or a live preview, and share what you wrote with a link. Runnable examples from the interview answers open here, ready to edit.",
   about: "",
+  /**
+   * /about, "How answers are written and checked": your real process in 3-5 sentences (sources you
+   * check against, how examples are tested, how corrections are handled). TODO(content)
+   */
+  aboutProcess: "",
 } satisfies Record<string, string>;

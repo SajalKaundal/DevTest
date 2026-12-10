@@ -12,7 +12,8 @@
    "j136"
   ],
   "t": "Mention single-threaded with an event loop, dynamic typing and first-class functions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j2": {
   "q": "What is the difference between var, let, and const?",
@@ -27,7 +28,8 @@
    "j149"
   ],
   "t": "Show the classic `for` loop with `setTimeout` and how `let` fixes it.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j3": {
   "q": "What is hoisting in JavaScript?",
@@ -42,7 +44,8 @@
    "j7"
   ],
   "t": "Contrast `var` (undefined), `let`/`const` (ReferenceError) and function declarations (usable).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j4": {
   "q": "What are the data types in JavaScript?",
@@ -57,7 +60,8 @@
    "j107"
   ],
   "t": "List primitives versus objects and how they're copied.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j5": {
   "q": "What is the typeof operator?",
@@ -72,7 +76,8 @@
    "j34"
   ],
   "t": "Mention the null and array cases.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j6": {
   "q": "What is the difference between == and ===?",
@@ -87,7 +92,8 @@
    "j17"
   ],
   "t": "Default to `===` and explain the one common exception (`x == null`).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j7": {
   "q": "What is a function in JavaScript?",
@@ -102,7 +108,8 @@
    "j10"
   ],
   "t": "Mention declarations, expressions and arrow functions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j8": {
   "q": "What is an arrow function?",
@@ -117,7 +124,8 @@
    "j22"
   ],
   "t": "Explain lexical `this` with an example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j9": {
   "q": "What is a callback function?",
@@ -132,7 +140,8 @@
    "j43"
   ],
   "t": "Give sync and async callback examples.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j10": {
   "q": "What is a closure?",
@@ -147,7 +156,8 @@
    "j103"
   ],
   "t": "Use a counter factory as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j11": {
   "q": "What is scope?",
@@ -162,7 +172,8 @@
    "j10"
   ],
   "t": "Name global, function and block scope.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j12": {
   "q": "What is block scope?",
@@ -177,7 +188,8 @@
    "j10"
   ],
   "t": "Show an if block with let and var.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j13": {
   "q": "What is global scope?",
@@ -192,7 +204,8 @@
    "j33"
   ],
   "t": "Mention globalThis.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j14": {
   "q": "What is local scope?",
@@ -207,7 +220,8 @@
    "j41"
   ],
   "t": "Explain the scope chain lookup.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j15": {
   "q": "What is the 'this' keyword?",
@@ -222,7 +236,8 @@
    "j58"
   ],
   "t": "List the four binding rules.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j16": {
   "q": "What is NaN?",
@@ -237,7 +252,8 @@
    "j4"
   ],
   "t": "Mention NaN !== NaN.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j17": {
   "q": "What is the difference between null and undefined?",
@@ -252,7 +268,8 @@
    "j37"
   ],
   "t": "Explain intent: undefined is \"not set\", null is \"set to nothing\".",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j18": {
   "q": "What are template literals?",
@@ -267,7 +284,8 @@
    "j4"
   ],
   "t": "Mention tagged templates.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j19": {
   "q": "What is destructuring?",
@@ -282,7 +300,8 @@
    "j37"
   ],
   "t": "Show object and array forms.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j20": {
   "q": "What are default parameters?",
@@ -297,7 +316,8 @@
    "j22"
   ],
   "t": "Show defaults with destructuring.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j21": {
   "q": "What is the spread operator?",
@@ -312,7 +332,8 @@
    "j40"
   ],
   "t": "Show copying arrays and objects.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j22": {
   "q": "What is the rest operator?",
@@ -327,7 +348,8 @@
    "j7"
   ],
   "t": "Contrast with spread.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j23": {
   "q": "What is an array?",
@@ -342,7 +364,8 @@
    "j67"
   ],
   "t": "Name mutating and non-mutating methods.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j24": {
   "q": "What is an object?",
@@ -357,7 +380,8 @@
    "j104"
   ],
   "t": "Compare objects and Map.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j25": {
   "q": "How do you loop through arrays?",
@@ -372,7 +396,8 @@
    "j30"
   ],
   "t": "Compare for, for...of and forEach.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "01-basics"
  },
  "j26": {
   "q": "What is the map() method?",
@@ -387,7 +412,8 @@
    "j169"
   ],
   "t": "Say map returns a new array of the same length.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j27": {
   "q": "What is the filter() method?",
@@ -402,7 +428,8 @@
    "j170"
   ],
   "t": "Show chaining with map.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j28": {
   "q": "What is the reduce() method?",
@@ -417,7 +444,8 @@
    "j179"
   ],
   "t": "Use summing and grouping examples.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j29": {
   "q": "What is forEach()?",
@@ -432,7 +460,8 @@
    "j26"
   ],
   "t": "Use for...of for async loops.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j30": {
   "q": "Difference between map and forEach?",
@@ -447,7 +476,8 @@
    "j111"
   ],
   "t": "Answer by return value.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j31": {
   "q": "What is JSON?",
@@ -462,7 +492,8 @@
    "j92"
   ],
   "t": "Name the supported types.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j32": {
   "q": "What is JSON.parse() and JSON.stringify()?",
@@ -477,7 +508,8 @@
    "j17"
   ],
   "t": "Mention structuredClone.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j33": {
   "q": "What is 'strict mode'?",
@@ -492,7 +524,8 @@
    "j149"
   ],
   "t": "List what it changes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j34": {
   "q": "What is type coercion?",
@@ -507,7 +540,8 @@
    "j39"
   ],
   "t": "Give `\"5\" + 1` and `\"5\" - 1`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j35": {
   "q": "What is truthy and falsy?",
@@ -522,7 +556,8 @@
    "j6"
   ],
   "t": "List the falsy values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j36": {
   "q": "What is short-circuiting?",
@@ -537,7 +572,8 @@
    "j37"
   ],
   "t": "Show both operators.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j37": {
   "q": "What is optional chaining?",
@@ -552,7 +588,8 @@
    "j19"
   ],
   "t": "Show method calls too.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j38": {
   "q": "What is nullish coalescing?",
@@ -567,7 +604,8 @@
    "j17"
   ],
   "t": "Contrast with ||.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j39": {
   "q": "What is dynamic typing?",
@@ -582,7 +620,8 @@
    "j1"
   ],
   "t": "Mention TypeScript.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j40": {
   "q": "What is immutability?",
@@ -597,7 +636,8 @@
    "j2"
   ],
   "t": "Explain why React relies on it.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j41": {
   "q": "What is an execution context?",
@@ -612,7 +652,8 @@
    "j11"
   ],
   "t": "Name creation and execution phases.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j42": {
   "q": "What is the Call Stack?",
@@ -627,7 +668,8 @@
    "j101"
   ],
   "t": "Walk through nested calls.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j43": {
   "q": "What is the Event Loop?",
@@ -642,7 +684,8 @@
    "j42"
   ],
   "t": "Walk through a small output puzzle.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j44": {
   "q": "What is the difference between Microtasks and Macrotasks?",
@@ -657,7 +700,8 @@
    "j101"
   ],
   "t": "Name examples of each.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j45": {
   "q": "What is debounce?",
@@ -672,7 +716,8 @@
    "j10"
   ],
   "t": "Use search input as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j46": {
   "q": "What is throttle?",
@@ -687,7 +732,8 @@
    "j10"
   ],
   "t": "Use scroll as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j47": {
   "q": "What is currying?",
@@ -702,7 +748,8 @@
    "j10"
   ],
   "t": "Show add(1)(2)(3).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j48": {
   "q": "What is function composition?",
@@ -717,7 +764,8 @@
    "j111"
   ],
   "t": "Compare compose and pipe.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j49": {
   "q": "What is an IIFE?",
@@ -732,7 +780,8 @@
    "j136"
   ],
   "t": "Mention modules replaced most uses.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j50": {
   "q": "What is recursion?",
@@ -747,7 +796,8 @@
    "j165"
   ],
   "t": "Mention memoisation for repeated work.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "02-core"
  },
  "j51": {
   "q": "What is a prototype in JavaScript?",
@@ -762,7 +812,8 @@
    "j54"
   ],
   "t": "Distinguish `__proto__` and `prototype`.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j52": {
   "q": "What is the prototype chain?",
@@ -777,7 +828,8 @@
    "j53"
   ],
   "t": "Draw the chain for an array.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j53": {
   "q": "Difference between Class and Prototype inheritance?",
@@ -792,7 +844,8 @@
    "j55"
   ],
   "t": "Show the same code both ways.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j54": {
   "q": "What is inheritance in JS?",
@@ -807,7 +860,8 @@
    "j55"
   ],
   "t": "Mention composition over deep inheritance.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j55": {
   "q": "What is Object.create()?",
@@ -822,7 +876,8 @@
    "j24"
   ],
   "t": "Show creating with a prototype.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j56": {
   "q": "What is bind()?",
@@ -837,7 +892,8 @@
    "j15"
   ],
   "t": "Compare bind, call and apply.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j57": {
   "q": "What is call()?",
@@ -852,7 +908,8 @@
    "j15"
   ],
   "t": "Show borrowing a method.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j58": {
   "q": "What is apply()?",
@@ -867,7 +924,8 @@
    "j148"
   ],
   "t": "Mention spread as the modern option.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j59": {
   "q": "What is a shallow copy?",
@@ -882,7 +940,8 @@
    "j40"
   ],
   "t": "Show a nested mutation bug.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j60": {
   "q": "What is a deep copy?",
@@ -897,7 +956,8 @@
    "j191"
   ],
   "t": "Mention structuredClone.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j61": {
   "q": "Difference between find() and filter()?",
@@ -912,7 +972,8 @@
    "j69"
   ],
   "t": "Compare return values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j62": {
   "q": "Difference between slice() and splice()?",
@@ -927,7 +988,8 @@
    "j113"
   ],
   "t": "Show both signatures.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j63": {
   "q": "Difference between push() and unshift()?",
@@ -942,7 +1004,8 @@
    "j67"
   ],
   "t": "Mention return values.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j64": {
   "q": "What is includes()?",
@@ -957,7 +1020,8 @@
    "j70"
   ],
   "t": "Contrast with indexOf.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j65": {
   "q": "What is indexOf()?",
@@ -972,7 +1036,8 @@
    "j62"
   ],
   "t": "Show the comparison.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j66": {
   "q": "What is flat()?",
@@ -987,7 +1052,8 @@
    "j28"
   ],
   "t": "Mention Infinity.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j67": {
   "q": "What is sort()?",
@@ -1002,7 +1068,8 @@
    "j40"
   ],
   "t": "Show a numeric comparator.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j68": {
   "q": "What is reverse()?",
@@ -1017,7 +1084,8 @@
    "j40"
   ],
   "t": "Mention immutable alternatives.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j69": {
   "q": "What is every()?",
@@ -1032,7 +1100,8 @@
    "j64"
   ],
   "t": "Mention short-circuiting.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j70": {
   "q": "What is some()?",
@@ -1047,7 +1116,8 @@
    "j27"
   ],
   "t": "Mention short-circuiting.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j71": {
   "q": "What is a Promise?",
@@ -1062,7 +1132,8 @@
    "j120"
   ],
   "t": "Explain states and chaining.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j72": {
   "q": "What are the states of a Promise?",
@@ -1077,7 +1148,8 @@
    "j73"
   ],
   "t": "Name the three states.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j73": {
   "q": "What is async/await?",
@@ -1092,7 +1164,8 @@
    "j29"
   ],
   "t": "Show both versions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j74": {
   "q": "How to handle errors in async/await?",
@@ -1107,7 +1180,8 @@
    "j71"
   ],
   "t": "Show try/catch/finally.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j75": {
   "q": "What is Promise.all()?",
@@ -1122,7 +1196,8 @@
    "j72"
   ],
   "t": "Contrast with allSettled.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "03-objects-arrays-promises"
  },
  "j76": {
   "q": "What is Promise.race()?",
@@ -1137,7 +1212,8 @@
    "j95"
   ],
   "t": "Show a timeout race.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j77": {
   "q": "What is Promise.allSettled()?",
@@ -1152,7 +1228,8 @@
    "j74"
   ],
   "t": "Show reading results.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j78": {
   "q": "What is the Fetch API?",
@@ -1167,7 +1244,8 @@
    "j99"
   ],
   "t": "Show checking ok.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j79": {
   "q": "What is Axios?",
@@ -1182,7 +1260,8 @@
    "j189"
   ],
   "t": "Name interceptors as a reason.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j80": {
   "q": "What is an API call?",
@@ -1197,7 +1276,8 @@
    "j99"
   ],
   "t": "Describe a full request flow.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j81": {
   "q": "What is the DOM?",
@@ -1212,7 +1292,8 @@
    "hc50"
   ],
   "t": "Describe it as a tree.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j82": {
   "q": "What is DOM manipulation?",
@@ -1227,7 +1308,8 @@
    "j130"
   ],
   "t": "Mention batching reads and writes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j83": {
   "q": "What is event bubbling?",
@@ -1242,7 +1324,8 @@
    "j82"
   ],
   "t": "Use nested elements as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j84": {
   "q": "What is event capturing?",
@@ -1257,7 +1340,8 @@
    "j81"
   ],
   "t": "Explain the three phases.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j85": {
   "q": "What is event delegation?",
@@ -1272,7 +1356,8 @@
    "j82"
   ],
   "t": "Use a list of buttons as the example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j86": {
   "q": "What is addEventListener?",
@@ -1287,7 +1372,8 @@
    "j84"
   ],
   "t": "Mention options like once and passive.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j87": {
   "q": "Difference between innerHTML and textContent?",
@@ -1302,7 +1388,8 @@
    "j81"
   ],
   "t": "Default to textContent.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j88": {
   "q": "What is querySelector?",
@@ -1317,7 +1404,8 @@
    "j90"
   ],
   "t": "Compare with getElementById.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j89": {
   "q": "What is classList?",
@@ -1332,7 +1420,8 @@
    "j81"
   ],
   "t": "Show toggle.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j90": {
   "q": "What is dataset?",
@@ -1347,7 +1436,8 @@
    "j82"
   ],
   "t": "Show camelCase mapping.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j91": {
   "q": "Difference: LocalStorage vs SessionStorage?",
@@ -1362,7 +1452,8 @@
    "j132"
   ],
   "t": "Compare lifetime and scope.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j92": {
   "q": "What are Cookies?",
@@ -1377,7 +1468,8 @@
    "j100"
   ],
   "t": "Name the security flags.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j93": {
   "q": "What are Web APIs?",
@@ -1392,7 +1484,8 @@
    "j94"
   ],
   "t": "Give examples.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j94": {
   "q": "setTimeout vs setInterval?",
@@ -1407,7 +1500,8 @@
    "j46"
   ],
   "t": "Mention minimum delays.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j95": {
   "q": "What is clearTimeout?",
@@ -1422,7 +1516,8 @@
    "j86"
   ],
   "t": "Show debounce using it.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j96": {
   "q": "What is the History API?",
@@ -1437,7 +1532,8 @@
    "n23"
   ],
   "t": "Explain pushState for SPAs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j97": {
   "q": "What is the Location API?",
@@ -1452,7 +1548,8 @@
    "j99"
   ],
   "t": "Name useful properties.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j98": {
   "q": "What is the Navigator object?",
@@ -1467,7 +1564,8 @@
    "j96"
   ],
   "t": "Mention feature detection.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j99": {
   "q": "What is CORS?",
@@ -1482,7 +1580,8 @@
    "j92"
   ],
   "t": "Explain preflight.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j100": {
   "q": "What is the Same-Origin Policy?",
@@ -1497,7 +1596,8 @@
    "j92"
   ],
   "t": "Define an origin.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "04-browser"
  },
  "j101": {
   "q": "How does the event loop work internally?",
@@ -1512,7 +1612,8 @@
    "j117"
   ],
   "t": "Describe one loop iteration.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j102": {
   "q": "What is Garbage Collection?",
@@ -1527,7 +1628,8 @@
    "j105"
   ],
   "t": "Explain reachability.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j103": {
   "q": "What are memory leaks?",
@@ -1542,7 +1644,8 @@
    "j10"
   ],
   "t": "List common causes.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j104": {
   "q": "What is WeakMap?",
@@ -1557,7 +1660,8 @@
    "j24"
   ],
   "t": "Give a private data example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j105": {
   "q": "What is WeakSet?",
@@ -1572,7 +1676,8 @@
    "j106"
   ],
   "t": "Give a \"visited\" set example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j106": {
   "q": "What is Symbol?",
@@ -1587,7 +1692,8 @@
    "j108"
   ],
   "t": "Mention well-known symbols.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j107": {
   "q": "What is BigInt?",
@@ -1602,7 +1708,8 @@
    "j5"
   ],
   "t": "Mention money and IDs.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j108": {
   "q": "What is Proxy?",
@@ -1617,7 +1724,8 @@
    "j24"
   ],
   "t": "Show a get trap.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j109": {
   "q": "What is Reflect?",
@@ -1632,7 +1740,8 @@
    "j15"
   ],
   "t": "Explain pairing with Proxy.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j110": {
   "q": "How to implement currying?",
@@ -1647,7 +1756,8 @@
    "j48"
   ],
   "t": "Write a generic curry.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j111": {
   "q": "What are Pure Functions?",
@@ -1662,7 +1772,8 @@
    "j114"
   ],
   "t": "Give the two rules.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j112": {
   "q": "What are side effects?",
@@ -1677,7 +1788,8 @@
    "j26"
   ],
   "t": "Give examples.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j113": {
   "q": "What are immutability patterns?",
@@ -1692,7 +1804,8 @@
    "j21"
   ],
   "t": "Show spread updates.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j114": {
   "q": "What are Higher-Order Functions?",
@@ -1707,7 +1820,8 @@
    "j9"
   ],
   "t": "Name map, filter and reduce.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j115": {
   "q": "What is Memoization?",
@@ -1722,7 +1836,8 @@
    "j104"
   ],
   "t": "Show a memoise function.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j116": {
   "q": "How do Promises work internally?",
@@ -1737,7 +1852,8 @@
    "j72"
   ],
   "t": "Describe callbacks queued as microtasks.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j117": {
   "q": "What is the Async Queue?",
@@ -1752,7 +1868,8 @@
    "j75"
   ],
   "t": "Explain limiting work.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j118": {
   "q": "What is the Microtask Queue?",
@@ -1767,7 +1884,8 @@
    "j116"
   ],
   "t": "Name queueMicrotask.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j119": {
   "q": "What is Callback Hell?",
@@ -1782,7 +1900,8 @@
    "j73"
   ],
   "t": "Show the async/await version.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j120": {
   "q": "What is Promise Chaining?",
@@ -1797,7 +1916,8 @@
    "j74"
   ],
   "t": "Show values flowing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j121": {
   "q": "What is the Singleton Pattern?",
@@ -1812,7 +1932,8 @@
    "j123"
   ],
   "t": "Note modules are singletons.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j122": {
   "q": "What is the Factory Pattern?",
@@ -1827,7 +1948,8 @@
    "j55"
   ],
   "t": "Show a factory function.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j123": {
   "q": "What is the Observer Pattern?",
@@ -1842,7 +1964,8 @@
    "j121"
   ],
   "t": "Give an example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j124": {
   "q": "What is the Module Pattern?",
@@ -1857,7 +1980,8 @@
    "j10"
   ],
   "t": "Compare with ES modules.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j125": {
   "q": "What is the Pub-Sub Pattern?",
@@ -1872,7 +1996,8 @@
    "j103"
   ],
   "t": "Contrast with observer.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "05-advanced"
  },
  "j126": {
   "q": "What is Code Splitting?",
@@ -1887,7 +2012,8 @@
    "r96"
   ],
   "t": "Mention dynamic import.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j127": {
   "q": "What is Lazy Loading?",
@@ -1902,7 +2028,8 @@
    "r95"
   ],
   "t": "Give an image example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j128": {
   "q": "What is Tree Shaking?",
@@ -1917,7 +2044,8 @@
    "j130"
   ],
   "t": "Mention ES modules.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j129": {
   "q": "Debounce vs Throttle use cases?",
@@ -1932,7 +2060,8 @@
    "j168"
   ],
   "t": "Give one use case per technique.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j130": {
   "q": "JS Optimization techniques?",
@@ -1947,7 +2076,8 @@
    "j115"
   ],
   "t": "List techniques by impact.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j131": {
   "q": "What is XSS?",
@@ -1962,7 +2092,8 @@
    "j92"
   ],
   "t": "Name stored, reflected and DOM XSS.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j132": {
   "q": "What is CSRF?",
@@ -1977,7 +2108,8 @@
    "j134"
   ],
   "t": "Explain the attack.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j133": {
   "q": "What is Sanitization?",
@@ -1992,7 +2124,8 @@
    "j132"
   ],
   "t": "Mention DOMPurify.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j134": {
   "q": "What is JWT?",
@@ -2007,7 +2140,8 @@
    "j132"
   ],
   "t": "Explain signing and expiry.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j135": {
   "q": "Difference: AuthN vs AuthZ?",
@@ -2022,7 +2156,8 @@
    "n120"
   ],
   "t": "Give examples.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j136": {
   "q": "What are ES6 Modules?",
@@ -2037,7 +2172,8 @@
    "j126"
   ],
   "t": "Show named and default exports.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j137": {
   "q": "What is Dynamic Import?",
@@ -2052,7 +2188,8 @@
    "r98"
   ],
   "t": "Show await import().",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j138": {
   "q": "Optional Chaining deep usage?",
@@ -2067,7 +2204,8 @@
    "j17"
   ],
   "t": "Show calls and indexing.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j139": {
   "q": "Nullish (??) vs OR (||)?",
@@ -2082,7 +2220,8 @@
    "j17"
   ],
   "t": "Show the difference.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j140": {
   "q": "What are Private Fields?",
@@ -2097,7 +2236,8 @@
    "j51"
   ],
   "t": "Explain true privacy.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j141": {
   "q": "What is Unit Testing?",
@@ -2112,7 +2252,8 @@
    "j144"
   ],
   "t": "Describe a good unit test.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j142": {
   "q": "What is Jest?",
@@ -2127,7 +2268,8 @@
    "r157"
   ],
   "t": "Mention Vitest.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j143": {
   "q": "What is Mocking?",
@@ -2142,7 +2284,8 @@
    "r160"
   ],
   "t": "Explain what to mock.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j144": {
   "q": "What is Snapshot Testing?",
@@ -2157,7 +2300,8 @@
    "j145"
   ],
   "t": "Say when they help.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j145": {
   "q": "What is Integration Testing?",
@@ -2172,7 +2316,8 @@
    "j142"
   ],
   "t": "Contrast with unit tests.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j146": {
   "q": "How to use Proxy for validation?",
@@ -2187,7 +2332,8 @@
    "j149"
   ],
   "t": "Show a validation trap.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j147": {
   "q": "What is the temporal dead zone (TDZ)?",
@@ -2202,7 +2348,8 @@
    "j41"
   ],
   "t": "Show the ReferenceError.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j148": {
   "q": "What is function.prototype.apply used for?",
@@ -2217,7 +2364,8 @@
    "j22"
   ],
   "t": "Show Math.max with an array.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j149": {
   "q": "What is the purpose of Object.freeze()?",
@@ -2232,7 +2380,8 @@
    "j113"
   ],
   "t": "Contrast with seal.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j150": {
   "q": "What is the purpose of Object.seal()?",
@@ -2247,7 +2396,8 @@
    "j40"
   ],
   "t": "Compare freeze, seal and preventExtensions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "06-perf-security-testing"
  },
  "j151": {
   "q": "What is a Generator function?",
@@ -2262,7 +2412,8 @@
    "j117"
   ],
   "t": "Show yield and next().",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j152": {
   "q": "What is iterator protocol?",
@@ -2277,7 +2428,8 @@
    "j153"
   ],
   "t": "Implement a range iterator.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j153": {
   "q": "What is async generator?",
@@ -2292,7 +2444,8 @@
    "j117"
   ],
   "t": "Give a paginated API example.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j154": {
   "q": "What is a Worker Thread?",
@@ -2307,7 +2460,8 @@
    "j130"
   ],
   "t": "Name heavy work examples.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j155": {
   "q": "What is SharedArrayBuffer?",
@@ -2322,7 +2476,8 @@
    "j43"
   ],
   "t": "Explain shared memory.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j156": {
   "q": "What is Atomic operation in JS?",
@@ -2337,7 +2492,8 @@
    "j117"
   ],
   "t": "Name Atomics.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j157": {
   "q": "How to detect a memory leak in Chrome?",
@@ -2352,7 +2508,8 @@
    "r175"
   ],
   "t": "Describe heap snapshots.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j158": {
   "q": "What is a polyfill?",
@@ -2367,7 +2524,8 @@
    "j136"
   ],
   "t": "Contrast with transpiling.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j159": {
   "q": "What is a transpiler?",
@@ -2382,7 +2540,8 @@
    "j128"
   ],
   "t": "Name Babel, SWC, TypeScript.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j160": {
   "q": "What is the difference between shallow and deep freeze?",
@@ -2397,7 +2556,8 @@
    "j50"
   ],
   "t": "Write deepFreeze.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j161": {
   "q": "Reverse a string",
@@ -2412,7 +2572,8 @@
    "j50"
   ],
   "t": "Mention Array.from for Unicode.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j162": {
   "q": "Check if a string is a palindrome",
@@ -2427,7 +2588,8 @@
    "j64"
   ],
   "t": "Mention two-pointer approach.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j163": {
   "q": "Find duplicate numbers in an array",
@@ -2442,7 +2604,8 @@
    "j104"
   ],
   "t": "Discuss complexity.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j164": {
   "q": "Remove duplicates from an array",
@@ -2457,7 +2620,8 @@
    "j21"
   ],
   "t": "Show the Set one-liner.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j165": {
   "q": "Flatten a nested array",
@@ -2472,7 +2636,8 @@
    "j28"
   ],
   "t": "Write recursive and iterative versions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j166": {
   "q": "Deep clone an object",
@@ -2487,7 +2652,8 @@
    "j104"
   ],
   "t": "Use a WeakMap for cycles.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j167": {
   "q": "Implement a debounce function",
@@ -2502,7 +2668,8 @@
    "j10"
   ],
   "t": "Write it in under 10 lines.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j168": {
   "q": "Implement a throttle function",
@@ -2517,7 +2684,8 @@
    "j10"
   ],
   "t": "Discuss leading and trailing calls.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j169": {
   "q": "Create a polyfill for map()",
@@ -2532,7 +2700,8 @@
    "j158"
   ],
   "t": "Use Array.prototype carefully.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j170": {
   "q": "Create a polyfill for filter()",
@@ -2547,7 +2716,8 @@
    "j158"
   ],
   "t": "Mirror the spec.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j171": {
   "q": "Create a polyfill for reduce()",
@@ -2562,7 +2732,8 @@
    "j158"
   ],
   "t": "Handle the empty-array error.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j172": {
   "q": "Implement a simple Promise",
@@ -2577,7 +2748,8 @@
    "j118"
   ],
   "t": "Use queueMicrotask.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j173": {
   "q": "Create a custom event emitter",
@@ -2592,7 +2764,8 @@
    "j86"
   ],
   "t": "Use a Map of sets.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j174": {
   "q": "Implement an LRU cache",
@@ -2607,7 +2780,8 @@
    "j190"
   ],
   "t": "Explain Map ordering.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j175": {
   "q": "Generate Fibonacci sequence",
@@ -2622,7 +2796,8 @@
    "j151"
   ],
   "t": "Show memoised and iterative versions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "07-iterators-concurrency-coding"
  },
  "j176": {
   "q": "Find the factorial of a number",
@@ -2637,7 +2812,8 @@
    "j42"
   ],
   "t": "Write both versions.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j177": {
   "q": "Implement Binary Search",
@@ -2652,7 +2828,8 @@
    "j184"
   ],
   "t": "Explain O(log n).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j178": {
   "q": "Sort an array (Bubble Sort)",
@@ -2667,7 +2844,8 @@
    "j181"
   ],
   "t": "Mention it's O(n²).",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j179": {
   "q": "Group an array of objects by key",
@@ -2682,7 +2860,8 @@
    "j24"
   ],
   "t": "Show reduce and groupBy.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j180": {
   "q": "Count frequency of elements in array",
@@ -2697,7 +2876,8 @@
    "j24"
   ],
   "t": "Show a Map count.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j181": {
   "q": "Merge two sorted arrays",
@@ -2712,7 +2892,8 @@
    "j185"
   ],
   "t": "Use two pointers.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j182": {
   "q": "Chunk an array",
@@ -2727,7 +2908,8 @@
    "j179"
   ],
   "t": "Use slice in a loop.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j183": {
   "q": "Shuffle an array (Fisher-Yates)",
@@ -2742,7 +2924,8 @@
    "j25"
   ],
   "t": "Explain Fisher-Yates.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j184": {
   "q": "Find max and min in one pass",
@@ -2757,7 +2940,8 @@
    "j58"
   ],
   "t": "Use one loop.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j185": {
   "q": "Intersection of two arrays",
@@ -2772,7 +2956,8 @@
    "j64"
   ],
   "t": "Use a Set.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j186": {
   "q": "Union of two arrays",
@@ -2787,7 +2972,8 @@
    "j163"
   ],
   "t": "Use a Set.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j187": {
   "q": "Implement currying function",
@@ -2802,7 +2988,8 @@
    "j10"
   ],
   "t": "Use fn.length.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j188": {
   "q": "Implement function composition",
@@ -2817,7 +3004,8 @@
    "j114"
   ],
   "t": "Use reduceRight.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j189": {
   "q": "Retry an API call on failure",
@@ -2832,7 +3020,8 @@
    "ai44"
   ],
   "t": "Add backoff.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j190": {
   "q": "Implement a rate limiter",
@@ -2847,7 +3036,8 @@
    "n99"
   ],
   "t": "Describe token bucket.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j191": {
   "q": "Deep compare two objects",
@@ -2862,7 +3052,8 @@
    "j50"
   ],
   "t": "Handle types first.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j192": {
   "q": "Convert an array of pairs to an object",
@@ -2877,7 +3068,8 @@
    "j28"
   ],
   "t": "Use Object.fromEntries.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j193": {
   "q": "Convert an object to an array of pairs",
@@ -2892,7 +3084,8 @@
    "j194"
   ],
   "t": "Use Object.entries.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j194": {
   "q": "Flatten a nested object",
@@ -2907,7 +3100,8 @@
    "j166"
   ],
   "t": "Use dotted keys.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j195": {
   "q": "Implement Function.prototype.bind",
@@ -2922,7 +3116,8 @@
    "j15"
   ],
   "t": "Handle partial arguments.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j196": {
   "q": "Implement Function.prototype.call",
@@ -2937,7 +3132,8 @@
    "j106"
   ],
   "t": "Use a Symbol key.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j197": {
   "q": "Implement Function.prototype.apply",
@@ -2952,7 +3148,8 @@
    "j148"
   ],
   "t": "Reuse your call.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j198": {
   "q": "Implement an Async Queue",
@@ -2967,7 +3164,8 @@
    "j73"
   ],
   "t": "Track running count.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j199": {
   "q": "Implement Promise retry logic",
@@ -2982,7 +3180,8 @@
    "ai44"
   ],
   "t": "Add exponential backoff.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  },
  "j200": {
   "q": "Build a mini React-like state system",
@@ -2997,6 +3196,7 @@
    "r59"
   ],
   "t": "Explain subscribe and setState.",
-  "u": "2026-12-03"
+  "u": "2026-12-03",
+  "s": "08-coding-problems"
  }
 }
