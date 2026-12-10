@@ -693,6 +693,8 @@ function DashboardContent({ index }: { index: QuestionMeta[] }) {
 
         <div id="main-content" data-vt-pane="qa-pane" className="flex-1 overflow-y-auto custom-scrollbar scroll-smooth">
           <div className="max-w-3xl mx-auto px-4 md:px-8 py-8 md:py-12">
+            {/* the page's one H1 once the app is running; question and overview titles below are H2s */}
+            <h1 className="mb-4 text-xs font-extrabold uppercase tracking-widest text-slate-500">{PAGE_H1}</h1>
             {view === "overview" ? (
               <StudyOverview
                 stats={stats}
@@ -731,7 +733,7 @@ function DashboardContent({ index }: { index: QuestionMeta[] }) {
               ) : (
                 // placeholder in the answer's shape while the topic's answers download
                 <div aria-busy="true" aria-label="Loading answer">
-                  <h1 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-tight">{current.question}</h1>
+                  <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight leading-tight">{current.question}</h2>
                   <div className="mt-8 space-y-3 animate-pulse">
                     {[100, 94, 97, 60, 0, 88, 92, 70].map((w, i) => (
                       <div key={i} className={w ? "h-4 rounded bg-slate-200" : "h-4"} style={{ width: `${w}%` }} />
@@ -779,12 +781,17 @@ function DashboardContent({ index }: { index: QuestionMeta[] }) {
   );
 }
 
+const PAGE_H1 = "Frontend Interview Questions & Answers";
+
 export function Dashboard({ index }: { index: QuestionMeta[] }) {
   return (
     <Suspense
+      // useSearchParams makes the app render in the browser only, so this fallback is the server HTML:
+      // it carries the page's H1 until the app (which has its own copy of the same H1) replaces it
       fallback={
-        <div className="h-[calc(100dvh-var(--tabbar))] w-full flex items-center justify-center bg-[#fff8ec]">
+        <div className="h-[calc(100dvh-var(--tabbar))] w-full flex flex-col items-center justify-center gap-5 bg-[#fff8ec]">
           <LogoMark className="w-14 h-14 text-xl rounded-xl shadow-[4px_4px_0_#0b1020] animate-bounce" />
+          <h1 className="text-xs font-extrabold uppercase tracking-widest text-slate-500">{PAGE_H1}</h1>
         </div>
       }
     >

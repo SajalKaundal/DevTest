@@ -64,7 +64,7 @@ export function StudyOverview({
 
   return (
     <div className="pb-16">
-      <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight">Your progress</h1>
+      <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight">Your progress</h2>
       <p className="mt-2 text-slate-600">Saved on this device. Nothing leaves your browser.</p>
 
       <div className="mt-6 flex flex-wrap gap-3">

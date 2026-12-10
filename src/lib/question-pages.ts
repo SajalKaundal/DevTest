@@ -192,16 +192,23 @@ export function codeLang(q: Question): "js" | "ts" | "html" | "css" {
 const DATES = CONTENT_DATES as Record<string, { date: string; published?: string }>;
 
 /**
- * Content dates for a question page. `modified` is the same `updatedAt` the sitemap uses as lastmod,
- * so the visible date, JSON-LD dateModified and sitemap stay identical. `published` is the commit that
+ * Content dates for a question page. `modified` is the page's last-modified date (see lastModifiedOf),
+ * so the visible date, JSON-LD dateModified and sitemap lastmod stay identical. `published` is the commit that
  * first added the answer (content/answers/dates.json), never later than `modified`.
  */
 export function questionDates(q: Question): { published?: string; modified?: string } {
-  const modified = q.updatedAt;
   let published = DATES[`${q.topic}/${q.id}`]?.published;
-  if (published && modified && published > modified.slice(0, 10)) published = modified;
+  if (published && q.updatedAt && published > q.updatedAt.slice(0, 10)) published = q.updatedAt;
+  // no updated date: the published date is the last known change; neither: no date at all
+  const modified = q.updatedAt ?? published;
   return { published: published ?? modified, modified };
 }
+
+/**
+ * The single last-modified value for a question page: sitemap lastmod, the visible "Last updated"
+ * and JSON-LD dateModified all read this. Undefined when the question has no date of its own.
+ */
+export const lastModifiedOf = (q: Question): string | undefined => questionDates(q).modified;
 
 /** "3 December 2026" for an ISO date, formatted in UTC so build machines agree. */
 export const formatDate = (iso: string) =>

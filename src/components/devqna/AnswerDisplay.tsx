@@ -205,7 +205,7 @@ export function AnswerDisplay({
         )}
       </div>
 
-      <h1 className="mt-4 text-2xl md:text-4xl font-extrabold tracking-tight text-[#0b1020] leading-[1.15]">{question.question}</h1>
+      <h2 className="mt-4 text-2xl md:text-4xl font-extrabold tracking-tight text-[#0b1020] leading-[1.15]">{question.question}</h2>
 
       {/* actions */}
       <div className="mt-6 flex flex-wrap gap-2.5 m-scroll-row">

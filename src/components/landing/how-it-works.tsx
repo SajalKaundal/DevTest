@@ -36,6 +36,7 @@ export function DifficultyMeter({ stats, total }: { stats: LevelStat[]; total: n
           <Link
             key={s.level}
             href={`/questions-answers?${top ? `topic=${top.id}&` : ""}difficulty=${s.level}`}
+            rel="nofollow"
             className="group block rounded-xl p-3 -mx-3 transition-colors hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-yellow-300"
             style={{
               opacity: seen ? 1 : 0,

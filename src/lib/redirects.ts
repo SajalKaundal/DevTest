@@ -10,15 +10,11 @@ export type StaticRedirect = {
 export const STATIC_REDIRECTS: StaticRedirect[] = [
   { source: "/dashboard", destination: "/questions-answers", permanent: true },
   { source: "/dashboard/:path*", destination: "/questions-answers/:path*", permanent: true },
-  // Historical 404s discovered from code example relative imports in React answers
+  // Historical 404 discovered from a code example's relative import in a React answer.
+  // (/interview-questions/react/products-page had no related page, so it is left to 404.)
   {
     source: "/interview-questions/react/revenue-chart",
     destination: "/interview-questions/react/mini-dashboard-app",
-    permanent: true,
-  },
-  {
-    source: "/interview-questions/react/products-page",
-    destination: "/interview-questions/react/unit-vs-integration-testing",
     permanent: true,
   },
   // Page 1 of any paginated topic hub lives at the topic root

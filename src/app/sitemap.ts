@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { abs } from "@/lib/site";
 import { docData } from "@/app/docData";
 import { ALL_QUESTIONS } from "@/lib/questions";
-import { BASE, CANONICAL_TWIN, TOPIC_IDS, questionPath, questionsIn, questionsInPage, topicPageCount, topicPagePath } from "@/lib/question-pages";
+import { BASE, CANONICAL_TWIN, TOPIC_IDS, lastModifiedOf, questionPath, questionsIn, questionsInPage, topicPageCount, topicPagePath } from "@/lib/question-pages";
 import type { Question } from "@/lib/questions";
 import { isRedirectedPath } from "@/lib/redirects";
 
@@ -11,7 +11,7 @@ import { isRedirectedPath } from "@/lib/redirects";
  * Generated once at build time.
  * - Question pages use their own content date (`updatedAt`, kept in content/answers/dates.json
  *   by `npm run answers:build`), so each URL's lastmod moves only when that answer changes.
- * - Topic hubs use the newest date of the questions they list.
+ * - Topic hubs, the homepage and /questions-answers use the newest date of the questions they list.
  * - Other pages use the latest git commit that touched their own source files. Site-wide files
  *   (layout, header) are left out on purpose: a template tweak must not re-date every URL at once.
  *   If git history is unavailable, lastmod is omitted rather than faked with the build time.
@@ -19,8 +19,6 @@ import { isRedirectedPath } from "@/lib/redirects";
  * declares, and anything matching a redirect rule or listed twice is dropped.
  */
 export const dynamic = "force-static";
-
-const QUESTIONS = ["src/lib/questions.ts", "content/answers"];
 
 const commitCache = new Map<string, Date | undefined>();
 function lastCommit(paths: string[]): Date | undefined {
@@ -60,10 +58,14 @@ function page(
   };
 }
 
-/** Newest content date among the given questions; git date of the question bank as a fallback. */
+/**
+ * Newest content date among the given questions (each question's own updated date, else its
+ * published date). Questions with no date are skipped; with none at all, lastmod is omitted rather
+ * than borrowed from a shared date.
+ */
 function newest(qs: Question[]): Date | undefined {
-  const times = qs.map((q) => (q.updatedAt ? Date.parse(q.updatedAt) : NaN)).filter((t) => !Number.isNaN(t));
-  return times.length ? new Date(Math.max(...times)) : lastCommit(QUESTIONS);
+  const times = qs.map((q) => Date.parse(lastModifiedOf(q) ?? "")).filter((t) => !Number.isNaN(t));
+  return times.length ? new Date(Math.max(...times)) : undefined;
 }
 
 function content(path: string, qs: Question[], priority: number, changeFrequency: Entry["changeFrequency"]): Entry {
@@ -84,8 +86,9 @@ function canonicalOnly(entries: Entry[]): Entry[] {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return canonicalOnly([
-    page("/", ["src/app/page.tsx", "src/components/landing", ...QUESTIONS], 1, "weekly", [abs("/opengraph-image")]),
-    page("/questions-answers", ["src/app/questions-answers", "src/components/devqna", ...QUESTIONS], 0.9, "weekly"),
+    // listing pages: the newest date among the questions they list
+    { ...content("/", ALL_QUESTIONS, 1, "weekly"), images: [abs("/opengraph-image")] },
+    content("/questions-answers", ALL_QUESTIONS, 0.9, "weekly"),
     page("/coding-round", ["src/app/coding-round", "src/lib/coding-round-questions.ts", "src/lib/coding-round-content.ts"], 0.8, "monthly"),
     page("/playground", ["src/app/playground", "src/lib/playground"], 0.8, "monthly"),
     content(BASE, ALL_QUESTIONS, 0.9, "weekly"),
