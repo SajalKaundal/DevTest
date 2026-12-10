@@ -15,11 +15,25 @@ const SECURITY_HEADERS = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()" },
 ];
 
+/** Metadata image routes (src/app/**\/opengraph-image.tsx, twitter-image.tsx, apple-icon.tsx, icon1.tsx). */
+const NOINDEX_IMAGE_ROUTES = [
+  "/opengraph-image",
+  "/twitter-image",
+  "/apple-icon",
+  "/icon1",
+  "/interview-questions/:topic/opengraph-image",
+  "/interview-questions/:topic/:slug/opengraph-image",
+];
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   trailingSlash: false,
   async headers() {
-    return [{ source: "/:path*", headers: SECURITY_HEADERS }];
+    return [
+      { source: "/:path*", headers: SECURITY_HEADERS },
+      // generated share images and icons: fine to fetch, never to index as pages
+      ...NOINDEX_IMAGE_ROUTES.map((source) => ({ source, headers: [{ key: "X-Robots-Tag", value: "noindex" }] })),
+    ];
   },
   async redirects() {
     return STATIC_REDIRECTS;

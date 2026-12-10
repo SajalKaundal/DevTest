@@ -10,6 +10,8 @@
     "typecheck": "tsc --noEmit",
     "answers:build": "node scripts/build-answers.mjs",
     "answers:check": "npx tsx scripts/check-answers.ts",
+    "sitemap:check": "npx tsx scripts/check-sitemap.ts",
+    "thin:report": "npx tsx scripts/report-thin-pages.ts",
     "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {

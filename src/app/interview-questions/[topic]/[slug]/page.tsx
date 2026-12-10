@@ -17,6 +17,8 @@ import {
   prevNext,
   questionPath,
   followUpsOf,
+  formatDate,
+  questionDates,
   relatedQuestions,
   studyAppPath,
   summary,
@@ -66,6 +68,8 @@ export default async function QuestionPage({ params }: Props) {
     .slice(0, 8);
   const articleId = `${abs(path)}#article`;
   const stage = q.topic === "ai-agents" ? stageOf(q.id) : undefined;
+  // same date as the sitemap lastmod and the JSON-LD dateModified
+  const { published, modified } = questionDates(q);
 
   const schema = graph(
     webPage({ path, name: q.question, description, mainEntity: articleId, about: [label], imagePath: `${path}/opengraph-image` }),
@@ -86,6 +90,8 @@ export default async function QuestionPage({ params }: Props) {
       proficiencyLevel: LEVEL[q.difficulty],
       educationalLevel: LEVEL[q.difficulty],
       learningResourceType: "Interview question",
+      ...(published ? { datePublished: published } : {}),
+      ...(modified ? { dateModified: modified } : {}),
       inLanguage: "en",
       isAccessibleForFree: true,
       author: { "@id": ids.organization },
@@ -112,6 +118,11 @@ export default async function QuestionPage({ params }: Props) {
               {label}
             </Link>
             <span className={cn("px-2.5 py-1 rounded-full border-2 border-[#0b1020]", DIFF_CHIP[q.difficulty])}>{q.difficulty}</span>
+            {modified && (
+              <span className="text-slate-600 font-semibold">
+                Last updated <time dateTime={modified}>{formatDate(modified)}</time>
+              </span>
+            )}
           </div>
           <h1 className="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight leading-[1.12]">{q.question}</h1>
 
@@ -193,6 +204,7 @@ export default async function QuestionPage({ params }: Props) {
             </div>
             <Link
               href={studyAppPath(q)}
+              rel="nofollow"
               className="h-11 px-5 rounded-xl bg-[#0b1020] text-white font-extrabold flex items-center justify-center gap-2 shrink-0 hover:bg-[#2b4bff] transition-colors"
             >
               Open in study app <ArrowRight className="w-4 h-4" />

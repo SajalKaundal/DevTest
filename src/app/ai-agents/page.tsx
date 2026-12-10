@@ -152,6 +152,7 @@ export default function AiPathPage() {
               <div className="mt-5">
                 <Link
                   href={`/questions-answers?topic=ai-agents&q=ai${s.from}`}
+                  rel="nofollow"
                   className="inline-flex items-center gap-2 font-bold underline decoration-4 decoration-yellow-300 underline-offset-4 hover:decoration-[#2b4bff]"
                 >
                   Practise stage {s.n} in the study app <ArrowRight className="w-4 h-4" />
@@ -169,7 +170,7 @@ export default function AiPathPage() {
             them. Go back through the Hard questions without looking at the answers, then try question 50 as a timed system-design answer.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/questions-answers?topic=ai-agents" className="inline-flex items-center h-12 px-5 rounded-xl bg-yellow-300 text-[#0b1020] font-bold hover:bg-white">
+            <Link href="/questions-answers?topic=ai-agents" rel="nofollow" className="inline-flex items-center h-12 px-5 rounded-xl bg-yellow-300 text-[#0b1020] font-bold hover:bg-white">
               Open the study app
             </Link>
             <Link href={topicPath("ai-agents")} className="inline-flex items-center h-12 px-5 rounded-xl border-2 border-white/30 font-bold hover:border-white">

@@ -1,5 +1,6 @@
 import { ALL_QUESTIONS, type Difficulty, type Question, type Topic } from "@/lib/questions";
 import { BASE, TOPIC_IDS, TOPIC_INFO, topicPath } from "@/lib/question-routes";
+import CONTENT_DATES from "../../content/answers/dates.json";
 
 // light route helpers live in question-routes.ts so client components can use them without the question bank
 export { BASE, TOPIC_INFO, TOPIC_IDS, isTopic, topicPath, topicPagePath } from "@/lib/question-routes";
@@ -57,6 +58,7 @@ export const CANONICAL_TWIN: Record<string, string> = {
   r50: "rh7", // useRef
   r61: "rh8", // useLayoutEffect
   r63: "rh9", // useImperativeHandle
+  n115: "n107", // Next.js asks "How do you protect routes using middleware?" twice; the first page is canonical
 };
 
 const ownPath = (q: Question) => `${BASE}/${q.topic}/${SLUG_BY_ID.get(q.id)}`;
@@ -102,20 +104,24 @@ export function plainText(md: string) {
     .replace(/^#{1,6}\s+/gm, "")
     .replace(/^\s*[-*+]\s+/gm, "")
     .replace(/^\s*\d+\.\s+/gm, "")
-    .replace(/[*_>|]/g, "")
+    .replace(/^\s*>\s?/gm, "") // blockquote markers only, so "=>" and "a > b" survive
+    .replace(/(^|[^\w])_{1,2}([^_\s][^_]*?)_{1,2}(?![\w])/g, "$1$2") // _emphasis_, not NEXT_PUBLIC_ or __dirname
+    .replace(/[*|]/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
 
 /**
  * Meta description for a question page: prefers the per-question written 140-155 char
- * summary (`q.meta`), falling back to whole sentences without truncating mid-sentence.
+ * summary (`q.meta`), falling back to whole sentences. When the sentences that fit are too short
+ * to describe the page (a one-word "Yes." opener), the opening text is cut at a word boundary instead.
  */
 export function summary(q: Question, max = 155) {
   if (q.meta) return q.meta;
   const text = plainText(q.answer);
   if (text.length <= max) return text;
-  const sentences = text.match(/[^.!?]+[.!?]/g) ?? [text];
+  // a sentence ends at . ! or ? followed by a space or the end, so "Object.freeze" and "Next.js" stay whole
+  const sentences = text.match(/[\s\S]+?[.!?](?=\s|$)/g) ?? [text];
   let out = "";
   for (const s of sentences) {
     const candidate = out ? `${out} ${s.trim()}` : s.trim();
@@ -123,10 +129,8 @@ export function summary(q: Question, max = 155) {
     out = candidate;
   }
   if (out.length >= 90) return out;
-  const first = sentences[0].trim();
-  if (first.length <= max) return first;
-  const cut = first.slice(0, max - 1);
-  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.\-–]+$/, "") + ".";
+  const cut = text.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.\-–(]+$/, "") + "…";
 }
 
 /** Complete-sentence 140-155 char meta description for topic and paginated topic hub pages. */
@@ -146,16 +150,26 @@ export function topicSummary(t: Topic, page = 1): string {
   return `Page ${page} of ${totalPages}: ${label} interview questions ${start}–${end} with explanations, mistakes to avoid, and code examples.`;
 }
 
-/** Neighbours in the topic plus a spread of others, so every page links deeper into the set. */
+/**
+ * Related questions in the same topic. Questions carry no tags, so the strongest signal is the same
+ * difficulty: nearest same-difficulty questions in list order first (the list is grouped by
+ * sub-topic), then the nearest of any difficulty, then a deterministic spread across the topic.
+ */
 export function relatedQuestions(q: Question, count = 8) {
   const list = questionsIn(q.topic);
   const i = list.findIndex((x) => x.id === q.id);
   const picks: Question[] = [];
   const add = (x?: Question) => x && x.id !== q.id && !picks.includes(x) && picks.push(x);
+  const byDistance = list
+    .map((x, j) => ({ x, d: Math.abs(j - i) }))
+    .filter(({ x }) => x.id !== q.id)
+    .sort((a, b) => a.d - b.d);
+  for (const { x } of byDistance) {
+    if (picks.length >= Math.ceil(count / 2)) break;
+    if (x.difficulty === q.difficulty) add(x);
+  }
   add(list[i + 1]);
   add(list[i - 1]);
-  add(list[i + 2]);
-  // deterministic spread across the topic so links reach the whole list, not just the neighbours
   for (let k = 1; picks.length < count && k < list.length; k++) add(list[(i + k * 37) % list.length]);
   return picks.slice(0, count);
 }
@@ -174,3 +188,26 @@ export function codeLang(q: Question): "js" | "ts" | "html" | "css" {
   if (q.topic === "javascript") return "js";
   return "ts";
 }
+
+const DATES = CONTENT_DATES as Record<string, { date: string; published?: string }>;
+
+/**
+ * Content dates for a question page. `modified` is the same `updatedAt` the sitemap uses as lastmod,
+ * so the visible date, JSON-LD dateModified and sitemap stay identical. `published` is the commit that
+ * first added the answer (content/answers/dates.json), never later than `modified`.
+ */
+export function questionDates(q: Question): { published?: string; modified?: string } {
+  const modified = q.updatedAt;
+  let published = DATES[`${q.topic}/${q.id}`]?.published;
+  if (published && modified && published > modified.slice(0, 10)) published = modified;
+  return { published: published ?? modified, modified };
+}
+
+/** "3 December 2026" for an ISO date, formatted in UTC so build machines agree. */
+export const formatDate = (iso: string) =>
+  new Date(iso.length === 10 ? `${iso}T00:00:00Z` : iso).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });

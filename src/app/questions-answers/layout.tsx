@@ -4,6 +4,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { SITE, abs, socialMeta } from "@/lib/site";
 import { breadcrumb, freeOffer, graph, ids, webPage } from "@/lib/schema";
 import { ALL_QUESTIONS, TOPICS } from "@/lib/questions";
+import { topicPath } from "@/lib/question-routes";
+import { PAGE_INTROS } from "@/lib/page-intros";
+import { AppPageIntro } from "@/components/PageIntro";
 
 const title = "Questions & Answers";
 const seoTitle = "Frontend Interview Questions & Answers";
@@ -44,7 +47,7 @@ const schema = graph(
     hasPart: TOPICS.map((t) => ({
       "@type": "LearningResource",
       name: `${t.label} interview questions`,
-      url: `${abs(PATH)}?topic=${t.id}`,
+      url: abs(topicPath(t.id)),
       learningResourceType: "Practice questions",
       teaches: t.label,
       isAccessibleForFree: true,
@@ -59,6 +62,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <JsonLd data={schema} />
       <script dangerouslySetInnerHTML={{ __html: QA_THEME_SCRIPT }} />
       {children}
+      <AppPageIntro heading="Browse questions by topic" intro={PAGE_INTROS.questionsAnswers} topicLinks />
     </>
   );
 }

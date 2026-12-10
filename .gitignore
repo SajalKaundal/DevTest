@@ -45,3 +45,6 @@ devqna-debug.log
 firestore-debug.log
 # keep the documented example (placeholders only, no secrets)
 !.env.example
+
+# generated SEO reports (scripts/report-thin-pages.ts)
+/reports/

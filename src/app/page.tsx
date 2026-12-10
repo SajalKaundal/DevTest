@@ -270,6 +270,7 @@ export default function LandingPage() {
                     </ul>
                     <Link
                       href={`/questions-answers?topic=${t.id}`}
+                      rel="nofollow"
                       className="mt-6 font-bold rounded after:absolute after:inset-0 after:rounded-2xl after:content-[''] focus-visible:outline-none focus-visible:after:outline focus-visible:after:outline-4 focus-visible:after:outline-offset-4 focus-visible:after:outline-yellow-300"
                     >
                       Start {t.label}{" "}
@@ -292,6 +293,7 @@ export default function LandingPage() {
                     <li key={r.id}>
                       <Link
                         href={roundHref(r.question)}
+                        rel="nofollow"
                         className="relative z-10 flex gap-2.5 font-medium leading-snug rounded hover:underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
                       >
                         <span className="mt-0.5 shrink-0" aria-hidden>→</span>
@@ -347,6 +349,7 @@ export default function LandingPage() {
                 </Link>
                 <Link
                   href="/questions-answers?topic=ai-agents"
+                  rel="nofollow"
                   className="inline-flex items-center rounded-xl border-2 border-white/30 px-5 h-12 font-bold hover:border-white transition-colors"
                 >
                   Practise all {aiList.length}
@@ -513,6 +516,7 @@ export default function LandingPage() {
                     <li key={l.level}>
                       <Link
                         href={`/questions-answers?${top ? `topic=${top.id}&` : ""}difficulty=${l.level}`}
+                        rel="nofollow"
                         className="hover:text-white transition-colors"
                       >
                         {l.level} <span className="tabular-nums text-slate-500">({l.count})</span>

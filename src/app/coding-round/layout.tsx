@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE, abs, socialMeta } from "@/lib/site";
 import { breadcrumb, freeOffer, graph, ids, webPage } from "@/lib/schema";
+import { PAGE_INTROS } from "@/lib/page-intros";
+import { AppPageIntro } from "@/components/PageIntro";
 import { CODING_ROUND_QUESTIONS } from "@/lib/coding-round-questions";
 
 const title = "Coding round";
@@ -49,6 +51,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <>
       <JsonLd data={schema} />
       {children}
+      <AppPageIntro heading="About the coding round" intro={PAGE_INTROS.codingRound} />
     </>
   );
 }

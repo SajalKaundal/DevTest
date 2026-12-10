@@ -26,6 +26,8 @@ import { ConfirmDialog, type Ask } from "@/components/playground/ConfirmDialog";
 import { fromB64, toB64 } from "@/lib/playground/share";
 import { readRaw, writeRaw, type WriteResult } from "@/lib/storage";
 import { useDebouncedSave } from "@/hooks/useDebouncedSave";
+import { PAGE_INTROS } from "@/lib/page-intros";
+import { AppPageIntro } from "@/components/PageIntro";
 import { runInWorker, type TestResult, type WorkerMsg } from "@/lib/playground/runner";
 import {
   CHALLENGES,
@@ -977,6 +979,9 @@ export default function Playground() {
           {toast}
         </div>
       )}
+
+      {/* server-rendered with the page; sits above the footer so it reads as part of the page */}
+      <AppPageIntro heading="About the playground" intro={PAGE_INTROS.playground} flush />
 
       <footer className="border-t-2 border-[#0b1020] bg-[#0b1020] text-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 text-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">

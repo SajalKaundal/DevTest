@@ -7,6 +7,7 @@ import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { SITE, SITE_HOST, socialMeta } from "@/lib/site";
 import { breadcrumb, graph, ids, webPage } from "@/lib/schema";
 import { ALL_QUESTIONS, TOPICS } from "@/lib/questions";
+import { PAGE_INTROS } from "@/lib/page-intros";
 import { CODING_ROUND_QUESTIONS } from "@/lib/coding-round-questions";
 
 const PATH = "/about";
@@ -110,6 +111,7 @@ export default function AboutPage() {
             {TOPICS.map((t) => t.label).join(", ").replace(/, ([^,]*)$/, " and $1")}, with clear answers, runnable code,
             timed coding tasks and a playground to try things out.
           </p>
+          {PAGE_INTROS.about && <p className="mt-4 text-lg text-slate-700 max-w-2xl leading-relaxed">{PAGE_INTROS.about}</p>}
 
           <dl className="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {stats.map((s) => (

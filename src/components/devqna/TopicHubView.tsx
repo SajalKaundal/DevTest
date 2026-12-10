@@ -20,6 +20,7 @@ import {
 import type { Topic } from "@/lib/topics";
 import { cn } from "@/lib/utils";
 import { AI_PATH } from "@/lib/ai-path";
+import { TOPIC_INTROS } from "@/lib/page-intros";
 
 const DIFF_CHIP = { Easy: "bg-emerald-300", Medium: "bg-amber-300", Hard: "bg-rose-400" } as const;
 
@@ -88,6 +89,7 @@ export function TopicHubView({ topic, page }: { topic: Topic; page: number }) {
           {page <= 1 ? `${all.length} ${label} interview questions and answers` : `${label} interview questions (${startIdx + 1}–${startIdx + items.length} of ${all.length})`}
         </h1>
         <p className="mt-4 text-lg text-slate-700 max-w-2xl leading-relaxed">{blurb}</p>
+        {page <= 1 && TOPIC_INTROS[topic] && <p className="mt-3 text-slate-700 max-w-2xl leading-relaxed">{TOPIC_INTROS[topic]}</p>}
 
         {topic === "ai-agents" && page <= 1 && (
           <Link
@@ -103,6 +105,7 @@ export function TopicHubView({ topic, page }: { topic: Topic; page: number }) {
         <div className="mt-6 flex flex-wrap gap-3 items-center">
           <Link
             href={`/questions-answers?topic=${topic}`}
+            rel="nofollow"
             className="h-11 px-5 rounded-xl bg-yellow-300 border-2 border-[#0b1020] font-extrabold flex items-center shadow-[3px_3px_0_#0b1020] hover:-translate-y-0.5 transition-transform"
           >
             Practice {label} in the study app

@@ -29,7 +29,8 @@
  * Last-updated dates (the sitemap's lastmod): an explicit `--- updated` wins. Otherwise
  * content/answers/dates.json keeps a content hash and date per entry, and an entry's date
  * changes only when its own content does. An entry seen for the first time is dated from
- * `git blame` on its lines (today if they are uncommitted). Commit dates.json with the content.
+ * `git blame` on its lines (today if they are uncommitted). Each entry also keeps a fixed
+ * `published` date: the commit that first added its `=== id |` header. Commit dates.json with the content.
  */
 import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
@@ -69,6 +70,36 @@ function blameDates(path) {
   } catch {
     return [];
   }
+}
+
+/**
+ * First-published date per entry ("topic/id" -> YYYY-MM-DD): the commit that first added its
+ * `=== id |` header, found in one pass over git history. Read only for entries whose published
+ * date is not yet stored; once stored in dates.json it never changes.
+ */
+let firstAdded = null;
+function firstAddedDates() {
+  const found = {};
+  try {
+    const out = execFileSync(
+      "git",
+      ["log", "--reverse", "--format=@@commit %cI", "-p", "--unified=0", "--no-renames", "--", "content/answers"],
+      { cwd: ROOT, encoding: "utf8", maxBuffer: 512 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] }
+    );
+    let date = null;
+    let topic = null;
+    for (const l of out.split("\n")) {
+      if (l.startsWith("@@commit ")) date = l.slice(9, 19);
+      else if (l.startsWith("+++ b/content/answers/")) topic = l.slice(22).split("/")[0];
+      else if (date && topic && l.startsWith("+=== ")) {
+        const h = HEADER.exec(l.slice(1));
+        if (h) found[`${topic}/${h[1]}`] ??= date;
+      }
+    }
+  } catch {
+    // no git history: published dates fall back to the entry's first known date
+  }
+  return found;
 }
 
 let problems = 0;
@@ -144,7 +175,13 @@ for (const topic of readdirSync(SRC, { withFileTypes: true }).filter((d) => d.is
         const times = blame.slice(cur.start, end + 1).filter(Boolean);
         date = times.length ? new Date(Math.max(...times) * 1000).toISOString().slice(0, 10) : today();
       }
-      nextDates[key] = { hash, date };
+      let published = prevDates[key]?.published;
+      if (!published) {
+        firstAdded ??= firstAddedDates();
+        published = firstAdded[key] ?? date;
+      }
+      if (published > date) published = date; // never published after its own last update
+      nextDates[key] = { hash, date, published };
       out[cur.id] = {
         q: cur.q,
         d: cur.d,
